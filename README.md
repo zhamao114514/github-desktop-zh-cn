@@ -68,6 +68,34 @@ excerpt: ''
 
 汉化补丁没有独立的安装目录，它直接改写 GitHub Desktop 安装目录中的上述两个文件。工具右下角的 **“高级选项”** 展开后也会显示这两个位置，并可直接点击“打开文件夹”。
 
+## 手动构建汉化工具（开发与维护）
+
+如果需要从源码手动生成 `github_desktop汉化工具.exe`，请在 Windows 上使用 Windows PowerShell 运行仓库提供的构建脚本。
+
+**环境要求**：Windows 10/11，系统已安装 .NET Framework 4.x（提供 `csc.exe` 编译器）；不需要安装 Node.js、Visual Studio 或 NuGet 包。请使用完整项目目录，确保根目录下同时有 `gui\build.ps1` 和 `patches\4.0.1\patch.json`。
+
+1. 打开项目文件夹，在资源管理器地址栏输入 `powershell` 后按回车，或打开 PowerShell 并切换到项目根目录：
+
+   ```powershell
+   cd <项目根目录>
+   ```
+
+2. 在项目根目录运行以下命令：
+
+   ```powershell
+   powershell -NoProfile -ExecutionPolicy Bypass -File gui\build.ps1
+   ```
+
+3. 等待命令执行完成。成功后会输出生成文件的完整路径、大小和修改时间，产物位于：
+
+   ```text
+   dist\github_desktop汉化工具.exe
+   ```
+
+   如果 `dist` 目录不存在，脚本会自动创建；如果已有同名 exe，会直接覆盖。编译中间文件位于 `gui\build\`，可以忽略或手动清理。
+
+这条命令只重新编译汉化工具本身，不会修改已安装的 GitHub Desktop，也不会改动你的备份。默认会把 `patches\4.0.1\patch.json` 内嵌进 exe；如果更新了词典并重新生成了 `patch.json`，需要再次运行本命令，新版本号和汉化数据才会生效。需要指定其他补丁或输出文件名时，可在命令末尾追加 `-PatchFile <补丁JSON路径> -OutFile <输出exe路径>`。
+
 ## 让自己的 AI 修改这个项目
 
 仓库根目录的 [AGENTS.md](AGENTS.md) 是专门给 AI Agent 看的接手手册，包含实现原理、必须遵守的安全约束、增量汉化流程、新版本适配、其他语言支持、测试接口和已知局限。
@@ -87,7 +115,7 @@ excerpt: ''
 - **制作其他语言补丁**：`在现有项目基础上新增 <语言代码> 的目标语言补丁，翻译词典并处理 AGENTS.md 中说明的多语言路径和格式限制。`
 - **修改工具功能或界面**：说明具体交互、文案或视觉要求，并要求 AI 同步维护脚本版/GUI 引擎、补丁数据与文档。
 
-AI 修改词典后需要重新生成 `patch.json`，修改补丁数据后还需要重新构建 GUI；这些步骤、编码注意事项和沙盒验证方法都已写在 `AGENTS.md` 中。
+AI 修改词典后需要重新生成 `patch.json`，修改补丁数据后还需要按上文“手动构建汉化工具”一节重新构建 GUI；这些步骤、编码注意事项和沙盒验证方法都已写在 `AGENTS.md` 中。
 
 ---
 
