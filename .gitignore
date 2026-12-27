@@ -1,0 +1,19 @@
+# 构建产物与临时输出（均可重新生成，发布时上传到 GitHub Releases）
+/dist/
+/gui/build/
+
+# 临时测试目录与分析输出
+/test/
+/research/
+/catalog/
+*.tmp
+*.l10n.tmp
+
+# Node.js（仅维护工具可能用到）
+/node_modules/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

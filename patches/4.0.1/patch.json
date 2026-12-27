@@ -1,0 +1,3945 @@
+{
+  "schema": 1,
+  "name": "GitHub Desktop 简体中文补丁",
+  "language": "zh-CN",
+  "appVersion": "4.0.1",
+  "generatedAt": "2026-12-27T08:49:55.335Z",
+  "stats": {
+    "dictionaryEntries": 443,
+    "replacements": 652
+  },
+  "files": {
+    "renderer.js": {
+      "path": "resources/app/renderer.js",
+      "originalSha256": "df3eb963fd15715825a73f28309f16f559885dba9c1400c80b7baffaa4884bff",
+      "patchedSha256": "de8c992262ff3b2e64c7a9e141b92eabd72f6c5c19e8e9b8f698fcd6b91fee9a",
+      "originalBytes": 4225600,
+      "patchedBytes": 4225296,
+      "replacementCount": 572,
+      "replacements": [
+        {
+          "start": 894842,
+          "end": 894862,
+          "from": "`Fetching ${t.name}`",
+          "to": "`正在获取 ${t.name}`"
+        },
+        {
+          "start": 897713,
+          "end": 897732,
+          "from": "`Pulling ${t.name}`",
+          "to": "`正在拉取 ${t.name}`"
+        },
+        {
+          "start": 898780,
+          "end": 898802,
+          "from": "`Pushing to ${t.name}`",
+          "to": "`正在推送到 ${t.name}`"
+        },
+        {
+          "start": 1160236,
+          "end": 1160245,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 1162151,
+          "end": 1162160,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 1344656,
+          "end": 1344665,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 1446161,
+          "end": 1446183,
+          "from": "`Pushing to ${n.name}`",
+          "to": "`正在推送到 ${n.name}`"
+        },
+        {
+          "start": 1449902,
+          "end": 1449921,
+          "from": "`Pulling ${n.name}`",
+          "to": "`正在拉取 ${n.name}`"
+        },
+        {
+          "start": 1512195,
+          "end": 1512240,
+          "from": "`Pushing repository to ${t.friendlyEndpoint}`",
+          "to": "`正在将仓库推送到 ${t.friendlyEndpoint}`"
+        },
+        {
+          "start": 1534441,
+          "end": 1534450,
+          "from": "\"API key\"",
+          "to": "\"API 密钥\""
+        },
+        {
+          "start": 1932378,
+          "end": 1932396,
+          "from": "\"Show in Explorer\"",
+          "to": "\"在资源管理器中显示\""
+        },
+        {
+          "start": 2321515,
+          "end": 2321530,
+          "from": "\"Resize handle\"",
+          "to": "\"调整大小手柄\""
+        },
+        {
+          "start": 2416082,
+          "end": 2416116,
+          "from": "`Open in ${e.externalEditorLabel}`",
+          "to": "`在 ${e.externalEditorLabel} 中打开`"
+        },
+        {
+          "start": 2416138,
+          "end": 2416163,
+          "from": "`Open in ${e.shellLabel}`",
+          "to": "`在 ${e.shellLabel} 中打开`"
+        },
+        {
+          "start": 2416343,
+          "end": 2416359,
+          "from": "\"View on GitHub\"",
+          "to": "\"在 GitHub 上查看\""
+        },
+        {
+          "start": 2416646,
+          "end": 2416654,
+          "from": "\"Remove\"",
+          "to": "\"移除\""
+        },
+        {
+          "start": 2416787,
+          "end": 2416795,
+          "from": "\"Create\"",
+          "to": "\"创建\""
+        },
+        {
+          "start": 2563026,
+          "end": 2563033,
+          "from": "\"Clear\"",
+          "to": "\"清除\""
+        },
+        {
+          "start": 2564850,
+          "end": 2564858,
+          "from": "\"Filter\"",
+          "to": "\"筛选\""
+        },
+        {
+          "start": 2572889,
+          "end": 2572902,
+          "from": "\"Full Name: \"",
+          "to": "\"全名：\""
+        },
+        {
+          "start": 2573031,
+          "end": 2573039,
+          "from": "\"Path: \"",
+          "to": "\"路径：\""
+        },
+        {
+          "start": 2576281,
+          "end": 2576286,
+          "from": "\"Add\"",
+          "to": "\"添加\""
+        },
+        {
+          "start": 2584449,
+          "end": 2584459,
+          "from": "\"just now\"",
+          "to": "\"刚刚\""
+        },
+        {
+          "start": 2586132,
+          "end": 2586145,
+          "from": "\"Undo commit\"",
+          "to": "\"撤销提交\""
+        },
+        {
+          "start": 2586533,
+          "end": 2586539,
+          "from": "\"Undo\"",
+          "to": "\"撤销\""
+        },
+        {
+          "start": 2646202,
+          "end": 2646219,
+          "from": "\"Search for user\"",
+          "to": "\"搜索用户\""
+        },
+        {
+          "start": 2651117,
+          "end": 2651134,
+          "from": "`Remove ${Aa(e)}`",
+          "to": "`移除 ${Aa(e)}`"
+        },
+        {
+          "start": 2662238,
+          "end": 2662245,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 2671474,
+          "end": 2671478,
+          "from": "\"Ok\"",
+          "to": "\"确定\""
+        },
+        {
+          "start": 2671761,
+          "end": 2671769,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 2672199,
+          "end": 2672206,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 2676812,
+          "end": 2676821,
+          "from": "\"Email: \"",
+          "to": "\"邮箱：\""
+        },
+        {
+          "start": 2676995,
+          "end": 2677018,
+          "from": "\"Edit account identity\"",
+          "to": "\"编辑账户身份\""
+        },
+        {
+          "start": 2677212,
+          "end": 2677233,
+          "from": "\"repository settings\"",
+          "to": "\"仓库设置\""
+        },
+        {
+          "start": 2677640,
+          "end": 2677661,
+          "from": "\"repository settings\"",
+          "to": "\"仓库设置\""
+        },
+        {
+          "start": 2677753,
+          "end": 2677772,
+          "from": "\"Open git settings\"",
+          "to": "\"打开 Git 设置\""
+        },
+        {
+          "start": 2678316,
+          "end": 2678337,
+          "from": "\"Your Account Emails\"",
+          "to": "\"你的账户邮箱\""
+        },
+        {
+          "start": 2678789,
+          "end": 2678810,
+          "from": "\"repository settings\"",
+          "to": "\"仓库设置\""
+        },
+        {
+          "start": 2678932,
+          "end": 2678940,
+          "from": "\"Ignore\"",
+          "to": "\"忽略\""
+        },
+        {
+          "start": 2679386,
+          "end": 2679423,
+          "from": "\"Learn more about commit attribution\"",
+          "to": "\"了解提交归属\""
+        },
+        {
+          "start": 2679544,
+          "end": 2679556,
+          "from": "\"Learn more\"",
+          "to": "\"了解更多\""
+        },
+        {
+          "start": 2680465,
+          "end": 2680474,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 2684497,
+          "end": 2684509,
+          "from": "\"Remote URL\"",
+          "to": "\"远程 URL\""
+        },
+        {
+          "start": 2686579,
+          "end": 2686588,
+          "from": "\"Publish\"",
+          "to": "\"发布\""
+        },
+        {
+          "start": 2686684,
+          "end": 2686731,
+          "from": "\"Publish your repository to GitHub. Need help?\"",
+          "to": "\"将仓库发布到 GitHub。需要帮助？\""
+        },
+        {
+          "start": 2690523,
+          "end": 2690560,
+          "from": "\"Learn more about commit attribution\"",
+          "to": "\"了解提交归属\""
+        },
+        {
+          "start": 2690681,
+          "end": 2690694,
+          "from": "\"Learn more.\"",
+          "to": "\"了解更多。\""
+        },
+        {
+          "start": 2692666,
+          "end": 2692672,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 2693127,
+          "end": 2693134,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 2693610,
+          "end": 2693617,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 2693629,
+          "end": 2693636,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 2695075,
+          "end": 2695084,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 2697744,
+          "end": 2697765,
+          "from": "\"Repository settings\"",
+          "to": "\"仓库设置\""
+        },
+        {
+          "start": 2698316,
+          "end": 2698328,
+          "from": "\"Git config\"",
+          "to": "\"Git 配置\""
+        },
+        {
+          "start": 2698571,
+          "end": 2698577,
+          "from": "\"Save\"",
+          "to": "\"保存\""
+        },
+        {
+          "start": 2701236,
+          "end": 2701245,
+          "from": "\"Account\"",
+          "to": "\"账户\""
+        },
+        {
+          "start": 2701386,
+          "end": 2701405,
+          "from": "\"None (unassigned)\"",
+          "to": "\"无（未分配）\""
+        },
+        {
+          "start": 2722452,
+          "end": 2722464,
+          "from": "`Fetch ${t}`",
+          "to": "`获取 ${t}`"
+        },
+        {
+          "start": 2722723,
+          "end": 2722733,
+          "from": "\"Warning:\"",
+          "to": "\"警告：\""
+        },
+        {
+          "start": 2722920,
+          "end": 2722937,
+          "from": "`Force push ${t}`",
+          "to": "`强制推送 ${t}`"
+        },
+        {
+          "start": 2724097,
+          "end": 2724112,
+          "from": "\"Last fetched \"",
+          "to": "\"上次获取：\""
+        },
+        {
+          "start": 2724145,
+          "end": 2724160,
+          "from": "\"Never fetched\"",
+          "to": "\"从未获取\""
+        },
+        {
+          "start": 2727320,
+          "end": 2727338,
+          "from": "\"Push pull button\"",
+          "to": "\"推送/拉取按钮\""
+        },
+        {
+          "start": 2727602,
+          "end": 2727620,
+          "from": "\"Local commit run\"",
+          "to": "\"本地提交任务\""
+        },
+        {
+          "start": 2727633,
+          "end": 2727666,
+          "from": "\"Finish or cancel before syncing\"",
+          "to": "\"请在同步前完成或取消\""
+        },
+        {
+          "start": 2728765,
+          "end": 2728785,
+          "from": "\"Publish repository\"",
+          "to": "\"发布仓库\""
+        },
+        {
+          "start": 2728798,
+          "end": 2728833,
+          "from": "\"Publish this repository to GitHub\"",
+          "to": "\"将此仓库发布到 GitHub\""
+        },
+        {
+          "start": 2729053,
+          "end": 2729069,
+          "from": "\"Publish branch\"",
+          "to": "\"发布分支\""
+        },
+        {
+          "start": 2729147,
+          "end": 2729178,
+          "from": "\"Publish this branch to GitHub\"",
+          "to": "\"将此分支发布到 GitHub\""
+        },
+        {
+          "start": 2729179,
+          "end": 2729214,
+          "from": "\"Publish this branch to the remote\"",
+          "to": "\"将此分支发布到远程仓库\""
+        },
+        {
+          "start": 2729362,
+          "end": 2729378,
+          "from": "\"Publish branch\"",
+          "to": "\"发布分支\""
+        },
+        {
+          "start": 2729524,
+          "end": 2729536,
+          "from": "`Fetch ${e}`",
+          "to": "`获取 ${e}`"
+        },
+        {
+          "start": 2729677,
+          "end": 2729700,
+          "from": "`Pull ${e} with rebase`",
+          "to": "`以变基方式拉取 ${e}`"
+        },
+        {
+          "start": 2729701,
+          "end": 2729712,
+          "from": "`Pull ${e}`",
+          "to": "`拉取 ${e}`"
+        },
+        {
+          "start": 2730156,
+          "end": 2730167,
+          "from": "`Push ${e}`",
+          "to": "`推送 ${e}`"
+        },
+        {
+          "start": 2730379,
+          "end": 2730396,
+          "from": "`Force push ${e}`",
+          "to": "`强制推送 ${e}`"
+        },
+        {
+          "start": 2732077,
+          "end": 2732093,
+          "from": "\"Publish branch\"",
+          "to": "\"发布分支\""
+        },
+        {
+          "start": 2732131,
+          "end": 2732145,
+          "from": "\"Push commits\"",
+          "to": "\"推送提交\""
+        },
+        {
+          "start": 2737570,
+          "end": 2737583,
+          "from": "\"Full Name: \"",
+          "to": "\"全名：\""
+        },
+        {
+          "start": 2738623,
+          "end": 2738635,
+          "from": "\"New branch\"",
+          "to": "\"新建分支\""
+        },
+        {
+          "start": 2743387,
+          "end": 2743404,
+          "from": "\"You're all set!\"",
+          "to": "\"一切就绪！\""
+        },
+        {
+          "start": 2743648,
+          "end": 2743689,
+          "from": "\"Loading pull requests as fast as I can!\"",
+          "to": "\"正在尽快加载拉取请求！\""
+        },
+        {
+          "start": 2744059,
+          "end": 2744082,
+          "from": "\"create a pull request\"",
+          "to": "\"创建拉取请求\""
+        },
+        {
+          "start": 2839832,
+          "end": 2839848,
+          "from": "\"View on GitHub\"",
+          "to": "\"在 GitHub 上查看\""
+        },
+        {
+          "start": 2840086,
+          "end": 2840093,
+          "from": "\"Draft\"",
+          "to": "\"草稿\""
+        },
+        {
+          "start": 2840094,
+          "end": 2840100,
+          "from": "\"Open\"",
+          "to": "\"打开\""
+        },
+        {
+          "start": 2843410,
+          "end": 2843420,
+          "from": "\"Branches\"",
+          "to": "\"分支\""
+        },
+        {
+          "start": 2843501,
+          "end": 2843516,
+          "from": "\"Pull requests\"",
+          "to": "\"拉取请求\""
+        },
+        {
+          "start": 2845389,
+          "end": 2845401,
+          "from": "\"New branch\"",
+          "to": "\"新建分支\""
+        },
+        {
+          "start": 2866207,
+          "end": 2866223,
+          "from": "\"Current branch\"",
+          "to": "\"当前分支\""
+        },
+        {
+          "start": 2866409,
+          "end": 2866437,
+          "from": "`Current branch is ${r.ref}`",
+          "to": "`当前分支为 ${r.ref}`"
+        },
+        {
+          "start": 2866605,
+          "end": 2866620,
+          "from": "\"Detached HEAD\"",
+          "to": "\"分离的 HEAD\""
+        },
+        {
+          "start": 2867470,
+          "end": 2867502,
+          "from": "\"Current branch dropdown button\"",
+          "to": "\"当前分支下拉按钮\""
+        },
+        {
+          "start": 2872322,
+          "end": 2872330,
+          "from": "\"Path: \"",
+          "to": "\"路径：\""
+        },
+        {
+          "start": 2874352,
+          "end": 2874366,
+          "from": "\"New worktree\"",
+          "to": "\"新建工作树\""
+        },
+        {
+          "start": 2877970,
+          "end": 2877988,
+          "from": "\"Current worktree\"",
+          "to": "\"当前工作树\""
+        },
+        {
+          "start": 2878623,
+          "end": 2878657,
+          "from": "\"Current worktree dropdown button\"",
+          "to": "\"当前工作树下拉按钮\""
+        },
+        {
+          "start": 2879063,
+          "end": 2879087,
+          "from": "\"Revert progress button\"",
+          "to": "\"还原进度按钮\""
+        },
+        {
+          "start": 2879117,
+          "end": 2879129,
+          "from": "\"Reverting…\"",
+          "to": "\"正在还原…\""
+        },
+        {
+          "start": 2882021,
+          "end": 2882039,
+          "from": "\"Application menu\"",
+          "to": "\"应用菜单\""
+        },
+        {
+          "start": 3345383,
+          "end": 3345399,
+          "from": "\"Retry rollback\"",
+          "to": "\"重试回滚\""
+        },
+        {
+          "start": 3345400,
+          "end": 3345415,
+          "from": "\"Retry refresh\"",
+          "to": "\"重试刷新\""
+        },
+        {
+          "start": 3345546,
+          "end": 3345555,
+          "from": "\"Dismiss\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3345650,
+          "end": 3345659,
+          "from": "\"Details\"",
+          "to": "\"详情\""
+        },
+        {
+          "start": 3346110,
+          "end": 3346118,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3346222,
+          "end": 3346241,
+          "from": "\"Copilot is on it…\"",
+          "to": "\"Copilot 正在处理…\""
+        },
+        {
+          "start": 3346293,
+          "end": 3346373,
+          "from": "\"Grouping your changes into one or more commits and writing a message for each.\"",
+          "to": "\"正在将你的更改分组为一个或多个提交，并为每个提交编写说明。\""
+        },
+        {
+          "start": 3349238,
+          "end": 3349246,
+          "from": "\"Commit\"",
+          "to": "\"提交\""
+        },
+        {
+          "start": 3367679,
+          "end": 3367707,
+          "from": "\"Generating commit details…\"",
+          "to": "\"正在生成提交详情…\""
+        },
+        {
+          "start": 3368006,
+          "end": 3368034,
+          "from": "\"Generating commit details…\"",
+          "to": "\"正在生成提交详情…\""
+        },
+        {
+          "start": 3368151,
+          "end": 3368156,
+          "from": "\"New\"",
+          "to": "\"新增\""
+        },
+        {
+          "start": 3376246,
+          "end": 3376254,
+          "from": "\"Commit\"",
+          "to": "\"提交\""
+        },
+        {
+          "start": 3377856,
+          "end": 3377884,
+          "from": "\"Generating commit details…\"",
+          "to": "\"正在生成提交详情…\""
+        },
+        {
+          "start": 3378317,
+          "end": 3378345,
+          "from": "\"Generating commit details…\"",
+          "to": "\"正在生成提交详情…\""
+        },
+        {
+          "start": 3379510,
+          "end": 3379538,
+          "from": "\"Generating commit details…\"",
+          "to": "\"正在生成提交详情…\""
+        },
+        {
+          "start": 3381613,
+          "end": 3381635,
+          "from": "\"Show commit progress\"",
+          "to": "\"显示提交进度\""
+        },
+        {
+          "start": 3383651,
+          "end": 3383660,
+          "from": "\"Summary\"",
+          "to": "\"摘要\""
+        },
+        {
+          "start": 3383686,
+          "end": 3383702,
+          "from": "\"Commit summary\"",
+          "to": "\"提交摘要\""
+        },
+        {
+          "start": 3384280,
+          "end": 3384293,
+          "from": "\"Description\"",
+          "to": "\"描述\""
+        },
+        {
+          "start": 3384514,
+          "end": 3384534,
+          "from": "\"Commit description\"",
+          "to": "\"提交说明\""
+        },
+        {
+          "start": 3384554,
+          "end": 3384567,
+          "from": "\"Description\"",
+          "to": "\"描述\""
+        },
+        {
+          "start": 3394844,
+          "end": 3394861,
+          "from": "\"Stashed changes\"",
+          "to": "\"贮藏的更改\""
+        },
+        {
+          "start": 3394940,
+          "end": 3394949,
+          "from": "\"Restore\"",
+          "to": "\"恢复\""
+        },
+        {
+          "start": 3395025,
+          "end": 3395034,
+          "from": "\"Discard\"",
+          "to": "\"放弃\""
+        },
+        {
+          "start": 3395305,
+          "end": 3395314,
+          "from": "\"Restore\"",
+          "to": "\"恢复\""
+        },
+        {
+          "start": 3400167,
+          "end": 3400176,
+          "from": "\"Deleted\"",
+          "to": "\"已删除\""
+        },
+        {
+          "start": 3400502,
+          "end": 3400509,
+          "from": "\"Size:\"",
+          "to": "\"大小：\""
+        },
+        {
+          "start": 3400658,
+          "end": 3400665,
+          "from": "\"Added\"",
+          "to": "\"已添加\""
+        },
+        {
+          "start": 3400990,
+          "end": 3400997,
+          "from": "\"Size:\"",
+          "to": "\"大小：\""
+        },
+        {
+          "start": 3407249,
+          "end": 3407256,
+          "from": "\"Added\"",
+          "to": "\"已添加\""
+        },
+        {
+          "start": 3407531,
+          "end": 3407540,
+          "from": "\"Deleted\"",
+          "to": "\"已删除\""
+        },
+        {
+          "start": 3409496,
+          "end": 3409522,
+          "from": "\"Show whitespace changes?\"",
+          "to": "\"显示空白字符更改？\""
+        },
+        {
+          "start": 3409747,
+          "end": 3409752,
+          "from": "\"Yes\"",
+          "to": "\"是\""
+        },
+        {
+          "start": 3409770,
+          "end": 3409774,
+          "from": "\"No\"",
+          "to": "\"否\""
+        },
+        {
+          "start": 3423540,
+          "end": 3423549,
+          "from": "\"Search…\"",
+          "to": "\"搜索…\""
+        },
+        {
+          "start": 3442079,
+          "end": 3442085,
+          "from": "\"Copy\"",
+          "to": "\"复制\""
+        },
+        {
+          "start": 3442129,
+          "end": 3442141,
+          "from": "\"Select all\"",
+          "to": "\"全选\""
+        },
+        {
+          "start": 3454877,
+          "end": 3454894,
+          "from": "\"Open repository\"",
+          "to": "\"打开仓库\""
+        },
+        {
+          "start": 3456521,
+          "end": 3456532,
+          "from": "\"Show diff\"",
+          "to": "\"显示差异\""
+        },
+        {
+          "start": 3465065,
+          "end": 3465073,
+          "from": "\"Filter\"",
+          "to": "\"筛选\""
+        },
+        {
+          "start": 3475024,
+          "end": 3475031,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3475999,
+          "end": 3476014,
+          "from": "\"Clear filters\"",
+          "to": "\"清除筛选\""
+        },
+        {
+          "start": 3480802,
+          "end": 3480819,
+          "from": "\"Discard changes\"",
+          "to": "\"放弃更改\""
+        },
+        {
+          "start": 3481201,
+          "end": 3481223,
+          "from": "\"Discard all changes…\"",
+          "to": "\"放弃所有更改…\""
+        },
+        {
+          "start": 3481276,
+          "end": 3481296,
+          "from": "\"Stash all changes…\"",
+          "to": "\"贮藏所有更改…\""
+        },
+        {
+          "start": 3481297,
+          "end": 3481316,
+          "from": "\"Stash all changes\"",
+          "to": "\"贮藏所有更改\""
+        },
+        {
+          "start": 3482213,
+          "end": 3482227,
+          "from": "`Open in ${n}`",
+          "to": "`在 ${n} 中打开`"
+        },
+        {
+          "start": 3484704,
+          "end": 3484724,
+          "from": "\"Summary (required)\"",
+          "to": "\"摘要（必填）\""
+        },
+        {
+          "start": 3492463,
+          "end": 3492480,
+          "from": "\"Stashed Changes\"",
+          "to": "\"贮藏的更改\""
+        },
+        {
+          "start": 3494712,
+          "end": 3494808,
+          "from": "`${s!==n.length?`${(0,jc.Z)(s)} of `:\"\"}\\n    ${(0,jc.Z)(n.length)} changed file${Zm(n.length)}`",
+          "to": "`${s!==n.length?`${(0,jc.Z)(s)} of `:\"\"}\n    ${(0,jc.Z)(n.length)} 个更改的文件`"
+        },
+        {
+          "start": 3495722,
+          "end": 3495730,
+          "from": "\"Filter\"",
+          "to": "\"筛选\""
+        },
+        {
+          "start": 3496038,
+          "end": 3496089,
+          "from": "`${(0,jc.Z)(e.length)} changed file${Zm(e.length)}`",
+          "to": "`${(0,jc.Z)(e.length)} 个更改的文件`"
+        },
+        {
+          "start": 3498290,
+          "end": 3498300,
+          "from": "\"Warning:\"",
+          "to": "\"警告：\""
+        },
+        {
+          "start": 3498845,
+          "end": 3498882,
+          "from": "\"No files match your current filters\"",
+          "to": "\"没有文件匹配当前筛选条件\""
+        },
+        {
+          "start": 3499052,
+          "end": 3499067,
+          "from": "\"Clear filters\"",
+          "to": "\"清除筛选\""
+        },
+        {
+          "start": 3510904,
+          "end": 3510929,
+          "from": "\"Hide whitespace changes\"",
+          "to": "\"隐藏空白字符更改\""
+        },
+        {
+          "start": 3516003,
+          "end": 3516013,
+          "from": "\"Explorer\"",
+          "to": "\"资源管理器\""
+        },
+        {
+          "start": 3516159,
+          "end": 3516169,
+          "from": "\" menu or\"",
+          "to": "\" 菜单，或按\""
+        },
+        {
+          "start": 3516791,
+          "end": 3516834,
+          "from": "`View the files of your repository in ${e}`",
+          "to": "`在${e}中查看仓库文件`"
+        },
+        {
+          "start": 3517111,
+          "end": 3517163,
+          "from": "\"Open the repository page on GitHub in your browser\"",
+          "to": "\"在浏览器中打开此仓库的 GitHub 页面\""
+        },
+        {
+          "start": 3517890,
+          "end": 3517899,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 3517939,
+          "end": 3517984,
+          "from": "\"Open the repository in your external editor\"",
+          "to": "\"在外部编辑器中打开此仓库\""
+        },
+        {
+          "start": 3519458,
+          "end": 3519485,
+          "from": "\"View your stashed changes\"",
+          "to": "\"查看你贮藏的更改\""
+        },
+        {
+          "start": 3519549,
+          "end": 3519561,
+          "from": "\"View stash\"",
+          "to": "\"查看贮藏\""
+        },
+        {
+          "start": 3520105,
+          "end": 3520140,
+          "from": "\"Publish your repository to GitHub\"",
+          "to": "\"将仓库发布到 GitHub\""
+        },
+        {
+          "start": 3520332,
+          "end": 3520352,
+          "from": "\"Publish repository\"",
+          "to": "\"发布仓库\""
+        },
+        {
+          "start": 3521206,
+          "end": 3521227,
+          "from": "\"Publish your branch\"",
+          "to": "\"发布你的分支\""
+        },
+        {
+          "start": 3521291,
+          "end": 3521307,
+          "from": "\"Publish branch\"",
+          "to": "\"发布分支\""
+        },
+        {
+          "start": 3522187,
+          "end": 3522203,
+          "from": "`Pull ${t.name}`",
+          "to": "`拉取 ${t.name}`"
+        },
+        {
+          "start": 3523106,
+          "end": 3523122,
+          "from": "`Push ${t.name}`",
+          "to": "`推送 ${t.name}`"
+        },
+        {
+          "start": 3524013,
+          "end": 3524034,
+          "from": "\"Create Pull Request\"",
+          "to": "\"创建拉取请求\""
+        },
+        {
+          "start": 3524298,
+          "end": 3524320,
+          "from": "\"Preview Pull Request\"",
+          "to": "\"预览拉取请求\""
+        },
+        {
+          "start": 3525849,
+          "end": 3525867,
+          "from": "\"No local changes\"",
+          "to": "\"没有本地更改\""
+        },
+        {
+          "start": 3525896,
+          "end": 3526006,
+          "from": "\"There are no uncommitted changes in this repository. Here are some friendly suggestions for what to do next.\"",
+          "to": "\"此仓库中没有尚未提交的更改。以下是一些接下来可以做什么的建议。\""
+        },
+        {
+          "start": 3541826,
+          "end": 3541846,
+          "from": "\"No commits to list\"",
+          "to": "\"没有可列出的提交\""
+        },
+        {
+          "start": 3544893,
+          "end": 3544909,
+          "from": "\"View on GitHub\"",
+          "to": "\"在 GitHub 上查看\""
+        },
+        {
+          "start": 3544978,
+          "end": 3545005,
+          "from": "\"View on GitHub Enterprise\"",
+          "to": "\"在 GitHub Enterprise 上查看\""
+        },
+        {
+          "start": 3556486,
+          "end": 3556505,
+          "from": "\"Copy the full SHA\"",
+          "to": "\"复制完整 SHA\""
+        },
+        {
+          "start": 3563991,
+          "end": 3564005,
+          "from": "`Open in ${r}`",
+          "to": "`在 ${r} 中打开`"
+        },
+        {
+          "start": 3564339,
+          "end": 3564355,
+          "from": "\"View on GitHub\"",
+          "to": "\"在 GitHub 上查看\""
+        },
+        {
+          "start": 3564415,
+          "end": 3564442,
+          "from": "\"View on GitHub Enterprise\"",
+          "to": "\"在 GitHub Enterprise 上查看\""
+        },
+        {
+          "start": 3564867,
+          "end": 3564887,
+          "from": "\"No commit selected\"",
+          "to": "\"未选择提交\""
+        },
+        {
+          "start": 3572520,
+          "end": 3572535,
+          "from": "\"Merge options\"",
+          "to": "\"合并选项\""
+        },
+        {
+          "start": 3581598,
+          "end": 3581642,
+          "from": "`Behind (${(0,jc.Z)(e.aheadBehind.behind)})`",
+          "to": "`落后 (${(0,jc.Z)(e.aheadBehind.behind)})`"
+        },
+        {
+          "start": 3581674,
+          "end": 3581716,
+          "from": "`Ahead (${(0,jc.Z)(e.aheadBehind.ahead)})`",
+          "to": "`领先 (${(0,jc.Z)(e.aheadBehind.ahead)})`"
+        },
+        {
+          "start": 3588725,
+          "end": 3588748,
+          "from": "\"Install a text editor\"",
+          "to": "\"安装文本编辑器\""
+        },
+        {
+          "start": 3589509,
+          "end": 3589540,
+          "from": "`Open the ${Yf.e.name} website`",
+          "to": "`打开 ${Yf.e.name} 网站`"
+        },
+        {
+          "start": 3589830,
+          "end": 3589847,
+          "from": "\"Create a branch\"",
+          "to": "\"创建分支\""
+        },
+        {
+          "start": 3590446,
+          "end": 3590459,
+          "from": "\"Edit a file\"",
+          "to": "\"编辑文件\""
+        },
+        {
+          "start": 3590980,
+          "end": 3590993,
+          "from": "\"Open editor\"",
+          "to": "\"打开编辑器\""
+        },
+        {
+          "start": 3591106,
+          "end": 3591121,
+          "from": "\"Make a commit\"",
+          "to": "\"进行一次提交\""
+        },
+        {
+          "start": 3591360,
+          "end": 3591566,
+          "from": "\"A commit allows you to save sets of changes. In the “summary“ field in the bottom left, write a short message that describes the changes you made. When you’re done, click the blue Commit button to finish.\"",
+          "to": "\"提交用于保存一组更改。在左下角的“摘要”字段中，用简短的话描述你做的更改。完成后，点击蓝色的“提交”按钮即可。\""
+        },
+        {
+          "start": 3591603,
+          "end": 3591622,
+          "from": "\"Publish to GitHub\"",
+          "to": "\"发布到 GitHub\""
+        },
+        {
+          "start": 3591861,
+          "end": 3592002,
+          "from": "\"Publishing will “push”, or upload, your commits to this branch of your repository on GitHub. Publish using the third button in the top bar.\"",
+          "to": "\"发布会将你的提交“推送”（上传）到 GitHub 上仓库的此分支。点击顶部栏中的第三个按钮即可发布。\""
+        },
+        {
+          "start": 3592148,
+          "end": 3592169,
+          "from": "\"Open a pull request\"",
+          "to": "\"创建拉取请求\""
+        },
+        {
+          "start": 3592478,
+          "end": 3592675,
+          "from": "\"A pull request allows you to propose changes to the code. By opening one, you’re requesting that someone review and merge them. Since this is a demo repository, this pull request will be private.\"",
+          "to": "\"拉取请求用于向代码提出更改。创建拉取请求后，你就等于请他人审阅并合并这些更改。由于这是一个演示仓库，此拉取请求将是私密的。\""
+        },
+        {
+          "start": 3592786,
+          "end": 3592805,
+          "from": "\"Open pull request\"",
+          "to": "\"打开拉取请求\""
+        },
+        {
+          "start": 3593013,
+          "end": 3593028,
+          "from": "\"Exit tutorial\"",
+          "to": "\"退出教程\""
+        },
+        {
+          "start": 3593268,
+          "end": 3593274,
+          "from": "\"Skip\"",
+          "to": "\"跳过\""
+        },
+        {
+          "start": 3593597,
+          "end": 3593624,
+          "from": "\"Welcome to GitHub Desktop\"",
+          "to": "\"欢迎使用 GitHub Desktop\""
+        },
+        {
+          "start": 3593653,
+          "end": 3593729,
+          "from": "\"Use this tutorial to get comfortable with Git, GitHub, and GitHub Desktop.\"",
+          "to": "\"使用本教程熟悉 Git、GitHub 和 GitHub Desktop。\""
+        },
+        {
+          "start": 3595112,
+          "end": 3595126,
+          "from": "\"You're done!\"",
+          "to": "\"你已完成！\""
+        },
+        {
+          "start": 3595155,
+          "end": 3595259,
+          "from": "\"You’ve learned the basics on how to use GitHub Desktop. Here are some suggestions for what to do next.\"",
+          "to": "\"你已经学会了 GitHub Desktop 的基本用法。以下是一些接下来可以做什么的建议。\""
+        },
+        {
+          "start": 3595487,
+          "end": 3595504,
+          "from": "\"Open in browser\"",
+          "to": "\"在浏览器中打开\""
+        },
+        {
+          "start": 3595589,
+          "end": 3595614,
+          "from": "\"Create a new repository\"",
+          "to": "\"创建新仓库\""
+        },
+        {
+          "start": 3595675,
+          "end": 3595694,
+          "from": "\"Create repository\"",
+          "to": "\"创建仓库\""
+        },
+        {
+          "start": 3595783,
+          "end": 3595807,
+          "from": "\"Add a local repository\"",
+          "to": "\"添加本地仓库\""
+        },
+        {
+          "start": 3595879,
+          "end": 3595895,
+          "from": "\"Add repository\"",
+          "to": "\"添加仓库\""
+        },
+        {
+          "start": 3596302,
+          "end": 3596317,
+          "from": "\"Exit tutorial\"",
+          "to": "\"退出教程\""
+        },
+        {
+          "start": 3596601,
+          "end": 3596616,
+          "from": "\"Exit tutorial\"",
+          "to": "\"退出教程\""
+        },
+        {
+          "start": 3597729,
+          "end": 3597738,
+          "from": "\"Changes\"",
+          "to": "\"更改\""
+        },
+        {
+          "start": 3597867,
+          "end": 3597876,
+          "from": "\"History\"",
+          "to": "\"历史记录\""
+        },
+        {
+          "start": 3602417,
+          "end": 3602437,
+          "from": "\"Repository sidebar\"",
+          "to": "\"仓库边栏\""
+        },
+        {
+          "start": 3614977,
+          "end": 3614992,
+          "from": "\"Rename branch\"",
+          "to": "\"重命名分支\""
+        },
+        {
+          "start": 3615459,
+          "end": 3615465,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3615700,
+          "end": 3615734,
+          "from": "`Rename ${this.props.branch.name}`",
+          "to": "`重命名 ${this.props.branch.name}`"
+        },
+        {
+          "start": 3616554,
+          "end": 3616569,
+          "from": "\"Delete branch\"",
+          "to": "\"删除分支\""
+        },
+        {
+          "start": 3616942,
+          "end": 3616958,
+          "from": "\"Delete branch \"",
+          "to": "\"删除分支 \""
+        },
+        {
+          "start": 3617041,
+          "end": 3617072,
+          "from": "\"This action cannot be undone.\"",
+          "to": "\"此操作无法撤销。\""
+        },
+        {
+          "start": 3617180,
+          "end": 3617188,
+          "from": "\"Delete\"",
+          "to": "\"删除\""
+        },
+        {
+          "start": 3618127,
+          "end": 3618149,
+          "from": "\"Delete remote branch\"",
+          "to": "\"删除远程分支\""
+        },
+        {
+          "start": 3618480,
+          "end": 3618503,
+          "from": "\"Delete remote branch \"",
+          "to": "\"删除远程分支 \""
+        },
+        {
+          "start": 3618586,
+          "end": 3618617,
+          "from": "\"This action cannot be undone.\"",
+          "to": "\"此操作无法撤销。\""
+        },
+        {
+          "start": 3618823,
+          "end": 3618831,
+          "from": "\"Delete\"",
+          "to": "\"删除\""
+        },
+        {
+          "start": 3619718,
+          "end": 3619739,
+          "from": "\"Discard all changes\"",
+          "to": "\"放弃所有更改\""
+        },
+        {
+          "start": 3619740,
+          "end": 3619757,
+          "from": "\"Discard changes\"",
+          "to": "\"放弃更改\""
+        },
+        {
+          "start": 3619844,
+          "end": 3619869,
+          "from": "\"Confirm discard changes\"",
+          "to": "\"确认放弃更改\""
+        },
+        {
+          "start": 3622514,
+          "end": 3622542,
+          "from": "\"Sign in using your browser\"",
+          "to": "\"使用浏览器登录\""
+        },
+        {
+          "start": 3622959,
+          "end": 3622986,
+          "from": "\"Welcome to GitHub Desktop\"",
+          "to": "\"欢迎使用 GitHub Desktop\""
+        },
+        {
+          "start": 3623130,
+          "end": 3623143,
+          "from": "\"Welcome to \"",
+          "to": "\"欢迎使用 \""
+        },
+        {
+          "start": 3623362,
+          "end": 3623513,
+          "from": "\"GitHub Desktop is a seamless way to contribute to projects on GitHub and GitHub Enterprise. Sign in below to get started with your existing projects.\"",
+          "to": "\"GitHub Desktop 让你无缝参与 GitHub 和 GitHub Enterprise 上的项目。请在下方登录，开始使用你已有的项目。\""
+        },
+        {
+          "start": 3623794,
+          "end": 3623817,
+          "from": "\"Sign in to GitHub.com\"",
+          "to": "\"登录 GitHub.com\""
+        },
+        {
+          "start": 3623941,
+          "end": 3623949,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3624006,
+          "end": 3624036,
+          "from": "\"Sign in to GitHub Enterprise\"",
+          "to": "\"登录 GitHub Enterprise\""
+        },
+        {
+          "start": 3624148,
+          "end": 3624164,
+          "from": "\"New to GitHub?\"",
+          "to": "\"初次使用 GitHub？\""
+        },
+        {
+          "start": 3624276,
+          "end": 3624303,
+          "from": "\"Create your free account.\"",
+          "to": "\"免费创建账户。\""
+        },
+        {
+          "start": 3624371,
+          "end": 3624387,
+          "from": "\"Skip this step\"",
+          "to": "\"跳过此步骤\""
+        },
+        {
+          "start": 3624469,
+          "end": 3624511,
+          "from": "\"By creating an account, you agree to the\"",
+          "to": "\"创建账户即表示你同意\""
+        },
+        {
+          "start": 3624575,
+          "end": 3624593,
+          "from": "\"Terms of Service\"",
+          "to": "\"服务条款\""
+        },
+        {
+          "start": 3624727,
+          "end": 3624754,
+          "from": "\"GitHub Privacy Statement.\"",
+          "to": "\"GitHub 隐私声明。\""
+        },
+        {
+          "start": 3624784,
+          "end": 3624873,
+          "from": "\"GitHub Desktop sends usage metrics to improve the product and inform feature decisions.\"",
+          "to": "\"GitHub Desktop 会发送使用指标，以改进产品并辅助功能决策。\""
+        },
+        {
+          "start": 3624911,
+          "end": 3624943,
+          "from": "\"Learn more about user metrics.\"",
+          "to": "\"了解有关用户指标的更多信息。\""
+        },
+        {
+          "start": 3625704,
+          "end": 3625724,
+          "from": "\"Enterprise address\"",
+          "to": "\"企业服务器地址\""
+        },
+        {
+          "start": 3627986,
+          "end": 3628021,
+          "from": "\"Sign in to your GitHub Enterprise\"",
+          "to": "\"登录你的 GitHub Enterprise\""
+        },
+        {
+          "start": 3628074,
+          "end": 3628109,
+          "from": "\"Sign in to your GitHub Enterprise\"",
+          "to": "\"登录你的 GitHub Enterprise\""
+        },
+        {
+          "start": 3628224,
+          "end": 3628232,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3631485,
+          "end": 3631505,
+          "from": "\"Configure manually\"",
+          "to": "\"手动配置\""
+        },
+        {
+          "start": 3631724,
+          "end": 3631731,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 3632004,
+          "end": 3632011,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 3632392,
+          "end": 3632398,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3632411,
+          "end": 3632422,
+          "from": "\"Your Name\"",
+          "to": "\"你的姓名\""
+        },
+        {
+          "start": 3632760,
+          "end": 3632766,
+          "from": "\"Save\"",
+          "to": "\"保存\""
+        },
+        {
+          "start": 3633862,
+          "end": 3633877,
+          "from": "\"Configure Git\"",
+          "to": "\"配置 Git\""
+        },
+        {
+          "start": 3633930,
+          "end": 3633945,
+          "from": "\"Configure Git\"",
+          "to": "\"配置 Git\""
+        },
+        {
+          "start": 3634200,
+          "end": 3634208,
+          "from": "\"Finish\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 3634337,
+          "end": 3634345,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3642638,
+          "end": 3642654,
+          "from": "\"View conflicts\"",
+          "to": "\"查看冲突\""
+        },
+        {
+          "start": 3642868,
+          "end": 3642874,
+          "from": "\"Undo\"",
+          "to": "\"撤销\""
+        },
+        {
+          "start": 3644386,
+          "end": 3644402,
+          "from": "\"View conflicts\"",
+          "to": "\"查看冲突\""
+        },
+        {
+          "start": 3646362,
+          "end": 3646378,
+          "from": "\"View conflicts\"",
+          "to": "\"查看冲突\""
+        },
+        {
+          "start": 3648273,
+          "end": 3648289,
+          "from": "\"View conflicts\"",
+          "to": "\"查看冲突\""
+        },
+        {
+          "start": 3649348,
+          "end": 3649358,
+          "from": "\"Accounts\"",
+          "to": "\"账户\""
+        },
+        {
+          "start": 3649643,
+          "end": 3649656,
+          "from": "\"Add account\"",
+          "to": "\"添加账户\""
+        },
+        {
+          "start": 3650981,
+          "end": 3650991,
+          "from": "\"Sign out\"",
+          "to": "\"退出登录\""
+        },
+        {
+          "start": 3652196,
+          "end": 3652216,
+          "from": "\"Background updates\"",
+          "to": "\"后台更新\""
+        },
+        {
+          "start": 3652246,
+          "end": 3652288,
+          "from": "\"Show status icons in the repository list\"",
+          "to": "\"在仓库列表中显示状态图标\""
+        },
+        {
+          "start": 3653000,
+          "end": 3653007,
+          "from": "\"Usage\"",
+          "to": "\"用量\""
+        },
+        {
+          "start": 3653325,
+          "end": 3653353,
+          "from": "\"Use Git Credential Manager\"",
+          "to": "\"使用 Git 凭据管理器\""
+        },
+        {
+          "start": 3653995,
+          "end": 3654029,
+          "from": "\"Use system OpenSSH (recommended)\"",
+          "to": "\"使用系统 OpenSSH（推荐）\""
+        },
+        {
+          "start": 3656513,
+          "end": 3656521,
+          "from": "\"Author\"",
+          "to": "\"作者\""
+        },
+        {
+          "start": 3657030,
+          "end": 3657053,
+          "from": "\"Commit name and email\"",
+          "to": "\"提交姓名与邮箱\""
+        },
+        {
+          "start": 3658742,
+          "end": 3658799,
+          "from": "\"Sign in to an account to configure its commit identity.\"",
+          "to": "\"登录账户以配置其提交身份。\""
+        },
+        {
+          "start": 3659787,
+          "end": 3659817,
+          "from": "\"Loading Git configuration...\"",
+          "to": "\"正在加载 Git 配置...\""
+        },
+        {
+          "start": 3659980,
+          "end": 3660006,
+          "from": "\"Global Git configuration\"",
+          "to": "\"全局 Git 配置\""
+        },
+        {
+          "start": 3660195,
+          "end": 3660229,
+          "from": "\"Done editing global Git identity\"",
+          "to": "\"完成编辑全局 Git 身份\""
+        },
+        {
+          "start": 3660230,
+          "end": 3660256,
+          "from": "\"Edit global Git identity\"",
+          "to": "\"编辑全局 Git 身份\""
+        },
+        {
+          "start": 3660260,
+          "end": 3660266,
+          "from": "\"Done\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 3660267,
+          "end": 3660273,
+          "from": "\"Edit\"",
+          "to": "\"编辑\""
+        },
+        {
+          "start": 3663007,
+          "end": 3663013,
+          "from": "\"Edit\"",
+          "to": "\"编辑\""
+        },
+        {
+          "start": 3663033,
+          "end": 3663039,
+          "from": "\"Done\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 3663040,
+          "end": 3663046,
+          "from": "\"Edit\"",
+          "to": "\"编辑\""
+        },
+        {
+          "start": 3663195,
+          "end": 3663201,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3663322,
+          "end": 3663329,
+          "from": "\"Email\"",
+          "to": "\"电子邮箱\""
+        },
+        {
+          "start": 3664243,
+          "end": 3664251,
+          "from": "\"Custom\"",
+          "to": "\"自定义\""
+        },
+        {
+          "start": 3665992,
+          "end": 3665999,
+          "from": "\"Light\"",
+          "to": "\"浅色\""
+        },
+        {
+          "start": 3666152,
+          "end": 3666158,
+          "from": "\"Dark\"",
+          "to": "\"深色\""
+        },
+        {
+          "start": 3666453,
+          "end": 3666461,
+          "from": "\"System\"",
+          "to": "\"跟随系统\""
+        },
+        {
+          "start": 3666763,
+          "end": 3666770,
+          "from": "\"Theme\"",
+          "to": "\"主题\""
+        },
+        {
+          "start": 3667207,
+          "end": 3667220,
+          "from": "\"Date format\"",
+          "to": "\"日期格式\""
+        },
+        {
+          "start": 3667414,
+          "end": 3667427,
+          "from": "\"Time format\"",
+          "to": "\"时间格式\""
+        },
+        {
+          "start": 3667622,
+          "end": 3667637,
+          "from": "\"Number format\"",
+          "to": "\"数字格式\""
+        },
+        {
+          "start": 3667890,
+          "end": 3667927,
+          "from": "\"Prefer absolute dates over relative\"",
+          "to": "\"优先显示绝对日期而非相对日期\""
+        },
+        {
+          "start": 3668389,
+          "end": 3668405,
+          "from": "`${e} (default)`",
+          "to": "`${e}（默认）`"
+        },
+        {
+          "start": 3668477,
+          "end": 3668504,
+          "from": "\"Always show worktree list\"",
+          "to": "\"始终显示工作树列表\""
+        },
+        {
+          "start": 3669220,
+          "end": 3669226,
+          "from": "\"Path\"",
+          "to": "\"路径\""
+        },
+        {
+          "start": 3669454,
+          "end": 3669463,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3673656,
+          "end": 3673673,
+          "from": "\"External editor\"",
+          "to": "\"外部编辑器\""
+        },
+        {
+          "start": 3673835,
+          "end": 3673861,
+          "from": "\"Configure custom editor…\"",
+          "to": "\"配置自定义编辑器…\""
+        },
+        {
+          "start": 3674991,
+          "end": 3674998,
+          "from": "\"Shell\"",
+          "to": "\"终端\""
+        },
+        {
+          "start": 3675151,
+          "end": 3675176,
+          "from": "\"Configure custom shell…\"",
+          "to": "\"配置自定义终端…\""
+        },
+        {
+          "start": 3676945,
+          "end": 3676954,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3677379,
+          "end": 3677396,
+          "from": "\"External editor\"",
+          "to": "\"外部编辑器\""
+        },
+        {
+          "start": 3677645,
+          "end": 3677652,
+          "from": "\"Shell\"",
+          "to": "\"终端\""
+        },
+        {
+          "start": 3682823,
+          "end": 3682836,
+          "from": "\"Undo commit\"",
+          "to": "\"撤销提交\""
+        },
+        {
+          "start": 3683478,
+          "end": 3683506,
+          "from": "\"Show commit length warning\"",
+          "to": "\"显示提交摘要长度警告\""
+        },
+        {
+          "start": 3684073,
+          "end": 3684088,
+          "from": "\"Notifications\"",
+          "to": "\"通知\""
+        },
+        {
+          "start": 3684118,
+          "end": 3684140,
+          "from": "\"Enable notifications\"",
+          "to": "\"启用通知\""
+        },
+        {
+          "start": 3685441,
+          "end": 3685465,
+          "from": "\"Notifications Settings\"",
+          "to": "\"通知设置\""
+        },
+        {
+          "start": 3685663,
+          "end": 3685687,
+          "from": "\"Notifications Settings\"",
+          "to": "\"通知设置\""
+        },
+        {
+          "start": 3685880,
+          "end": 3685895,
+          "from": "\"Accessibility\"",
+          "to": "\"辅助功能\""
+        },
+        {
+          "start": 3685925,
+          "end": 3685942,
+          "from": "\"Underline links\"",
+          "to": "\"为链接添加下划线\""
+        },
+        {
+          "start": 3686376,
+          "end": 3686406,
+          "from": "\"Show check marks in the diff\"",
+          "to": "\"在差异中显示勾选标记\""
+        },
+        {
+          "start": 3688711,
+          "end": 3688718,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3690199,
+          "end": 3690220,
+          "from": "`${e.name} (default)`",
+          "to": "`${e.name}（默认）`"
+        },
+        {
+          "start": 3694072,
+          "end": 3694087,
+          "from": "\"Filter models\"",
+          "to": "\"筛选模型\""
+        },
+        {
+          "start": 3700954,
+          "end": 3700966,
+          "from": "\"Configure…\"",
+          "to": "\"配置…\""
+        },
+        {
+          "start": 3701034,
+          "end": 3701058,
+          "from": "\"Loading Copilot usage…\"",
+          "to": "\"正在加载 Copilot 用量…\""
+        },
+        {
+          "start": 3702933,
+          "end": 3702960,
+          "from": "\"Loading available models…\"",
+          "to": "\"正在加载可用模型…\""
+        },
+        {
+          "start": 3709780,
+          "end": 3709806,
+          "from": "\"Checking Copilot access…\"",
+          "to": "\"正在检查 Copilot 访问权限…\""
+        },
+        {
+          "start": 3715039,
+          "end": 3715048,
+          "from": "\"Options\"",
+          "to": "\"选项\""
+        },
+        {
+          "start": 3715418,
+          "end": 3715428,
+          "from": "\"Accounts\"",
+          "to": "\"账户\""
+        },
+        {
+          "start": 3715912,
+          "end": 3715924,
+          "from": "\"Appearance\"",
+          "to": "\"外观\""
+        },
+        {
+          "start": 3716043,
+          "end": 3716058,
+          "from": "\"Notifications\"",
+          "to": "\"通知\""
+        },
+        {
+          "start": 3716294,
+          "end": 3716304,
+          "from": "\"Advanced\"",
+          "to": "\"高级\""
+        },
+        {
+          "start": 3716423,
+          "end": 3716438,
+          "from": "\"Accessibility\"",
+          "to": "\"辅助功能\""
+        },
+        {
+          "start": 3728867,
+          "end": 3728873,
+          "from": "\"Save\"",
+          "to": "\"保存\""
+        },
+        {
+          "start": 3733734,
+          "end": 3733752,
+          "from": "\"Copilot settings\"",
+          "to": "\"Copilot 设置\""
+        },
+        {
+          "start": 3734542,
+          "end": 3734548,
+          "from": "\"Done\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 3734891,
+          "end": 3734909,
+          "from": "\"Custom providers\"",
+          "to": "\"自定义提供商\""
+        },
+        {
+          "start": 3735136,
+          "end": 3735151,
+          "from": "\"Add provider…\"",
+          "to": "\"添加提供商…\""
+        },
+        {
+          "start": 3735216,
+          "end": 3735222,
+          "from": "\"Done\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 3736007,
+          "end": 3736014,
+          "from": "\"Local\"",
+          "to": "\"本地\""
+        },
+        {
+          "start": 3736250,
+          "end": 3736266,
+          "from": "`Edit ${e.name}`",
+          "to": "`编辑 ${e.name}`"
+        },
+        {
+          "start": 3736377,
+          "end": 3736395,
+          "from": "`Remove ${e.name}`",
+          "to": "`移除 ${e.name}`"
+        },
+        {
+          "start": 3737249,
+          "end": 3737260,
+          "from": "`Edit ${t}`",
+          "to": "`编辑 ${t}`"
+        },
+        {
+          "start": 3737355,
+          "end": 3737368,
+          "from": "`Remove ${t}`",
+          "to": "`移除 ${t}`"
+        },
+        {
+          "start": 3738574,
+          "end": 3738580,
+          "from": "\"Save\"",
+          "to": "\"保存\""
+        },
+        {
+          "start": 3738581,
+          "end": 3738586,
+          "from": "\"Add\"",
+          "to": "\"添加\""
+        },
+        {
+          "start": 3738719,
+          "end": 3738729,
+          "from": "\"Provider\"",
+          "to": "\"提供商\""
+        },
+        {
+          "start": 3738785,
+          "end": 3738791,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3739256,
+          "end": 3739266,
+          "from": "\"Base URL\"",
+          "to": "\"基础 URL\""
+        },
+        {
+          "start": 3739458,
+          "end": 3739470,
+          "from": "\"API format\"",
+          "to": "\"API 格式\""
+        },
+        {
+          "start": 3739765,
+          "end": 3739784,
+          "from": "\"Azure API version\"",
+          "to": "\"Azure API 版本\""
+        },
+        {
+          "start": 3739945,
+          "end": 3739972,
+          "from": "\"Request timeout (seconds)\"",
+          "to": "\"请求超时（秒）\""
+        },
+        {
+          "start": 3740234,
+          "end": 3740250,
+          "from": "\"Authentication\"",
+          "to": "\"身份验证\""
+        },
+        {
+          "start": 3740354,
+          "end": 3740363,
+          "from": "\"API key\"",
+          "to": "\"API 密钥\""
+        },
+        {
+          "start": 3740409,
+          "end": 3740423,
+          "from": "\"Bearer token\"",
+          "to": "\"持有者令牌\""
+        },
+        {
+          "start": 3740467,
+          "end": 3740473,
+          "from": "\"None\"",
+          "to": "\"无\""
+        },
+        {
+          "start": 3740592,
+          "end": 3740606,
+          "from": "\"Bearer token\"",
+          "to": "\"持有者令牌\""
+        },
+        {
+          "start": 3740607,
+          "end": 3740616,
+          "from": "\"API key\"",
+          "to": "\"API 密钥\""
+        },
+        {
+          "start": 3741029,
+          "end": 3741037,
+          "from": "\"Models\"",
+          "to": "\"模型\""
+        },
+        {
+          "start": 3741593,
+          "end": 3741605,
+          "from": "\"Add model…\"",
+          "to": "\"添加模型…\""
+        },
+        {
+          "start": 3744962,
+          "end": 3744976,
+          "from": "\"Display name\"",
+          "to": "\"显示名称\""
+        },
+        {
+          "start": 3745268,
+          "end": 3745286,
+          "from": "\"Model identifier\"",
+          "to": "\"模型标识符\""
+        },
+        {
+          "start": 3745657,
+          "end": 3745675,
+          "from": "\"Reasoning effort\"",
+          "to": "\"推理力度\""
+        },
+        {
+          "start": 3746143,
+          "end": 3746152,
+          "from": "\"Default\"",
+          "to": "\"默认\""
+        },
+        {
+          "start": 3746277,
+          "end": 3746283,
+          "from": "\"Save\"",
+          "to": "\"保存\""
+        },
+        {
+          "start": 3746284,
+          "end": 3746289,
+          "from": "\"Add\"",
+          "to": "\"添加\""
+        },
+        {
+          "start": 3747104,
+          "end": 3747128,
+          "from": "\"Remove custom provider\"",
+          "to": "\"移除自定义提供商\""
+        },
+        {
+          "start": 3747613,
+          "end": 3747621,
+          "from": "\"Remove\"",
+          "to": "\"移除\""
+        },
+        {
+          "start": 3749370,
+          "end": 3749396,
+          "from": "\"Configure custom editor…\"",
+          "to": "\"配置自定义编辑器…\""
+        },
+        {
+          "start": 3749925,
+          "end": 3749937,
+          "from": "\"Open with…\"",
+          "to": "\"打开方式…\""
+        },
+        {
+          "start": 3750164,
+          "end": 3750170,
+          "from": "\"Open\"",
+          "to": "\"打开\""
+        },
+        {
+          "start": 3753154,
+          "end": 3753163,
+          "from": "\"Account\"",
+          "to": "\"账户\""
+        },
+        {
+          "start": 3756103,
+          "end": 3756112,
+          "from": "\"Sign in\"",
+          "to": "\"登录\""
+        },
+        {
+          "start": 3756631,
+          "end": 3756657,
+          "from": "`Sign out of @${e.login}?`",
+          "to": "`要退出 @${e.login} 的登录吗？`"
+        },
+        {
+          "start": 3757245,
+          "end": 3757255,
+          "from": "\"Sign out\"",
+          "to": "\"退出登录\""
+        },
+        {
+          "start": 3761215,
+          "end": 3761236,
+          "from": "\"Filter repositories\"",
+          "to": "\"筛选仓库\""
+        },
+        {
+          "start": 3761247,
+          "end": 3761268,
+          "from": "\"Filter repositories\"",
+          "to": "\"筛选仓库\""
+        },
+        {
+          "start": 3761660,
+          "end": 3761672,
+          "from": "\"Select all\"",
+          "to": "\"全选\""
+        },
+        {
+          "start": 3761736,
+          "end": 3761749,
+          "from": "\"Select none\"",
+          "to": "\"取消全选\""
+        },
+        {
+          "start": 3767193,
+          "end": 3767205,
+          "from": "\"Retry push\"",
+          "to": "\"重试推送\""
+        },
+        {
+          "start": 3767258,
+          "end": 3767265,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3767433,
+          "end": 3767446,
+          "from": "\"Retry clone\"",
+          "to": "\"重试克隆\""
+        },
+        {
+          "start": 3767627,
+          "end": 3767634,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3770144,
+          "end": 3770157,
+          "from": "\"Clone Again\"",
+          "to": "\"重新克隆\""
+        },
+        {
+          "start": 3770224,
+          "end": 3770232,
+          "from": "\"Remove\"",
+          "to": "\"移除\""
+        },
+        {
+          "start": 3775156,
+          "end": 3775178,
+          "from": "\"Add local repository\"",
+          "to": "\"添加本地仓库\""
+        },
+        {
+          "start": 3775409,
+          "end": 3775421,
+          "from": "\"Local path\"",
+          "to": "\"本地路径\""
+        },
+        {
+          "start": 3775434,
+          "end": 3775451,
+          "from": "\"repository path\"",
+          "to": "\"仓库路径\""
+        },
+        {
+          "start": 3775592,
+          "end": 3775601,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3775686,
+          "end": 3775702,
+          "from": "\"Add repository\"",
+          "to": "\"添加仓库\""
+        },
+        {
+          "start": 3778589,
+          "end": 3778595,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3778856,
+          "end": 3778868,
+          "from": "\"Local path\"",
+          "to": "\"本地路径\""
+        },
+        {
+          "start": 3779072,
+          "end": 3779081,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3786405,
+          "end": 3786417,
+          "from": "\"Git ignore\"",
+          "to": "\"Git 忽略文件\""
+        },
+        {
+          "start": 3786707,
+          "end": 3786716,
+          "from": "\"License\"",
+          "to": "\"许可证\""
+        },
+        {
+          "start": 3789406,
+          "end": 3789431,
+          "from": "\"Create a new repository\"",
+          "to": "\"创建新仓库\""
+        },
+        {
+          "start": 3790002,
+          "end": 3790019,
+          "from": "\"repository name\"",
+          "to": "\"仓库名称\""
+        },
+        {
+          "start": 3790036,
+          "end": 3790053,
+          "from": "\"repository path\"",
+          "to": "\"仓库路径\""
+        },
+        {
+          "start": 3790305,
+          "end": 3790318,
+          "from": "\"Description\"",
+          "to": "\"描述\""
+        },
+        {
+          "start": 3790519,
+          "end": 3790561,
+          "from": "\"Initialize this repository with a README\"",
+          "to": "\"使用 README 初始化此仓库\""
+        },
+        {
+          "start": 3790863,
+          "end": 3790882,
+          "from": "\"Create repository\"",
+          "to": "\"创建仓库\""
+        },
+        {
+          "start": 3792408,
+          "end": 3792436,
+          "from": "\"URL or username/repository\"",
+          "to": "\"URL 或 用户名/仓库\""
+        },
+        {
+          "start": 3792599,
+          "end": 3792649,
+          "from": "\"Repository URL or GitHub username and repository\"",
+          "to": "\"仓库 URL，或 GitHub 用户名/仓库名\""
+        },
+        {
+          "start": 3792812,
+          "end": 3792824,
+          "from": "\"Local path\"",
+          "to": "\"本地路径\""
+        },
+        {
+          "start": 3792837,
+          "end": 3792854,
+          "from": "\"repository path\"",
+          "to": "\"仓库路径\""
+        },
+        {
+          "start": 3792957,
+          "end": 3792966,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3794836,
+          "end": 3794862,
+          "from": "\"Filter your repositories\"",
+          "to": "\"筛选你的仓库\""
+        },
+        {
+          "start": 3795797,
+          "end": 3795807,
+          "from": "\"Archived\"",
+          "to": "\"已归档\""
+        },
+        {
+          "start": 3796811,
+          "end": 3796861,
+          "from": "`Loading repositories from ${n.friendlyEndpoint}…`",
+          "to": "`正在从 ${n.friendlyEndpoint} 加载仓库…`"
+        },
+        {
+          "start": 3797835,
+          "end": 3797847,
+          "from": "\"Local path\"",
+          "to": "\"本地路径\""
+        },
+        {
+          "start": 3797860,
+          "end": 3797877,
+          "from": "\"repository path\"",
+          "to": "\"仓库路径\""
+        },
+        {
+          "start": 3797980,
+          "end": 3797989,
+          "from": "\"Choose…\"",
+          "to": "\"选择…\""
+        },
+        {
+          "start": 3799781,
+          "end": 3799801,
+          "from": "\"Clone a repository\"",
+          "to": "\"克隆仓库\""
+        },
+        {
+          "start": 3800938,
+          "end": 3800945,
+          "from": "\"Clone\"",
+          "to": "\"克隆\""
+        },
+        {
+          "start": 3803445,
+          "end": 3803454,
+          "from": "\"Sign in\"",
+          "to": "\"登录\""
+        },
+        {
+          "start": 3803687,
+          "end": 3803717,
+          "from": "\"Sign in to GitHub Enterprise\"",
+          "to": "\"登录 GitHub Enterprise\""
+        },
+        {
+          "start": 3812377,
+          "end": 3812383,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3813102,
+          "end": 3813119,
+          "from": "\"Create a branch\"",
+          "to": "\"创建分支\""
+        },
+        {
+          "start": 3813197,
+          "end": 3813212,
+          "from": "\"Create branch\"",
+          "to": "\"创建分支\""
+        },
+        {
+          "start": 3818789,
+          "end": 3818799,
+          "from": "\"Continue\"",
+          "to": "\"继续\""
+        },
+        {
+          "start": 3819197,
+          "end": 3819217,
+          "from": "\"Enterprise address\"",
+          "to": "\"企业服务器地址\""
+        },
+        {
+          "start": 3820183,
+          "end": 3820211,
+          "from": "\"Sign in using your browser\"",
+          "to": "\"使用浏览器登录\""
+        },
+        {
+          "start": 3820212,
+          "end": 3820221,
+          "from": "\"Sign in\"",
+          "to": "\"登录\""
+        },
+        {
+          "start": 3821004,
+          "end": 3821026,
+          "from": "\"Unable to locate Git\"",
+          "to": "\"无法找到 Git\""
+        },
+        {
+          "start": 3821935,
+          "end": 3821942,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3822090,
+          "end": 3822097,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3822293,
+          "end": 3822325,
+          "from": "\"Unable to open external editor\"",
+          "to": "\"无法打开外部编辑器\""
+        },
+        {
+          "start": 3823126,
+          "end": 3823139,
+          "from": "\"Preferences\"",
+          "to": "\"首选项\""
+        },
+        {
+          "start": 3823774,
+          "end": 3823799,
+          "from": "\"Quit and Install Update\"",
+          "to": "\"退出并安装更新\""
+        },
+        {
+          "start": 3824511,
+          "end": 3824534,
+          "from": "\"Checking for updates…\"",
+          "to": "\"正在检查更新…\""
+        },
+        {
+          "start": 3824612,
+          "end": 3824633,
+          "from": "\"Downloading update…\"",
+          "to": "\"正在下载更新…\""
+        },
+        {
+          "start": 3824991,
+          "end": 3825052,
+          "from": "\"An update has been downloaded and is ready to be installed.\"",
+          "to": "\"更新已下载，可以安装。\""
+        },
+        {
+          "start": 3828675,
+          "end": 3828681,
+          "from": "\"None\"",
+          "to": "\"无\""
+        },
+        {
+          "start": 3829281,
+          "end": 3829287,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3829421,
+          "end": 3829434,
+          "from": "\"Description\"",
+          "to": "\"描述\""
+        },
+        {
+          "start": 3830594,
+          "end": 3830614,
+          "from": "\"Publish repository\"",
+          "to": "\"发布仓库\""
+        },
+        {
+          "start": 3831942,
+          "end": 3831951,
+          "from": "\"Sign in\"",
+          "to": "\"登录\""
+        },
+        {
+          "start": 3832183,
+          "end": 3832213,
+          "from": "\"Sign in to GitHub Enterprise\"",
+          "to": "\"登录 GitHub Enterprise\""
+        },
+        {
+          "start": 3832421,
+          "end": 3832441,
+          "from": "\"Publish repository\"",
+          "to": "\"发布仓库\""
+        },
+        {
+          "start": 3834944,
+          "end": 3834962,
+          "from": "\"Untrusted server\"",
+          "to": "\"不受信任的服务器\""
+        },
+        {
+          "start": 3836228,
+          "end": 3836248,
+          "from": "\"Let's get started!\"",
+          "to": "\"开始吧！\""
+        },
+        {
+          "start": 3836310,
+          "end": 3836330,
+          "from": "\"Let's get started!\"",
+          "to": "\"开始吧！\""
+        },
+        {
+          "start": 3836359,
+          "end": 3836418,
+          "from": "\"Add a repository to GitHub Desktop to start collaborating\"",
+          "to": "\"将仓库添加到 GitHub Desktop 以开始协作\""
+        },
+        {
+          "start": 3838595,
+          "end": 3838602,
+          "from": "\"Clone\"",
+          "to": "\"克隆\""
+        },
+        {
+          "start": 3840865,
+          "end": 3840884,
+          "from": "\"Remove repository\"",
+          "to": "\"移除仓库\""
+        },
+        {
+          "start": 3841621,
+          "end": 3841629,
+          "from": "\"Remove\"",
+          "to": "\"移除\""
+        },
+        {
+          "start": 3845605,
+          "end": 3845631,
+          "from": "\"GitHub Privacy Statement\"",
+          "to": "\"GitHub 隐私声明\""
+        },
+        {
+          "start": 3850656,
+          "end": 3850660,
+          "from": "\"Ok\"",
+          "to": "\"确定\""
+        },
+        {
+          "start": 3851587,
+          "end": 3851610,
+          "from": "\"Authentication failed\"",
+          "to": "\"身份验证失败\""
+        },
+        {
+          "start": 3852180,
+          "end": 3852190,
+          "from": "\"Username\"",
+          "to": "\"用户名\""
+        },
+        {
+          "start": 3852324,
+          "end": 3852334,
+          "from": "\"Password\"",
+          "to": "\"密码\""
+        },
+        {
+          "start": 3853339,
+          "end": 3853361,
+          "from": "\"Unable to open shell\"",
+          "to": "\"无法打开终端\""
+        },
+        {
+          "start": 3853565,
+          "end": 3853572,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3854052,
+          "end": 3854061,
+          "from": "\"Not now\"",
+          "to": "\"暂不\""
+        },
+        {
+          "start": 3855036,
+          "end": 3855070,
+          "from": "\"Update existing Git LFS filters?\"",
+          "to": "\"更新现有的 Git LFS 过滤器？\""
+        },
+        {
+          "start": 3855460,
+          "end": 3855485,
+          "from": "\"Update existing filters\"",
+          "to": "\"更新现有过滤器\""
+        },
+        {
+          "start": 3855503,
+          "end": 3855512,
+          "from": "\"Not now\"",
+          "to": "\"暂不\""
+        },
+        {
+          "start": 3855978,
+          "end": 3856003,
+          "from": "\"Upstream already exists\"",
+          "to": "\"上游分支已存在\""
+        },
+        {
+          "start": 3856643,
+          "end": 3856651,
+          "from": "\"Update\"",
+          "to": "\"更新\""
+        },
+        {
+          "start": 3856669,
+          "end": 3856677,
+          "from": "\"Ignore\"",
+          "to": "\"忽略\""
+        },
+        {
+          "start": 3858816,
+          "end": 3858823,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3858914,
+          "end": 3858921,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3859549,
+          "end": 3859573,
+          "from": "\"View all release notes\"",
+          "to": "\"查看所有发行说明\""
+        },
+        {
+          "start": 3859835,
+          "end": 3859850,
+          "from": "\"Delete branch\"",
+          "to": "\"删除分支\""
+        },
+        {
+          "start": 3860337,
+          "end": 3860345,
+          "from": "\"Delete\"",
+          "to": "\"删除\""
+        },
+        {
+          "start": 3861194,
+          "end": 3861231,
+          "from": "\"Confirm committing conflicted files\"",
+          "to": "\"确认提交有冲突的文件\""
+        },
+        {
+          "start": 3862555,
+          "end": 3862572,
+          "from": "\"Files too large\"",
+          "to": "\"文件过大\""
+        },
+        {
+          "start": 3863213,
+          "end": 3863228,
+          "from": "\"Commit anyway\"",
+          "to": "\"仍然提交\""
+        },
+        {
+          "start": 3863762,
+          "end": 3863787,
+          "from": "\"Newer commits on remote\"",
+          "to": "\"远程仓库有更新的提交\""
+        },
+        {
+          "start": 3864305,
+          "end": 3864312,
+          "from": "\"Fetch\"",
+          "to": "\"获取\""
+        },
+        {
+          "start": 3867378,
+          "end": 3867389,
+          "from": "\"Overwrite\"",
+          "to": "\"覆盖\""
+        },
+        {
+          "start": 3867908,
+          "end": 3867924,
+          "from": "\"Discard stash?\"",
+          "to": "\"要放弃贮藏吗？\""
+        },
+        {
+          "start": 3868532,
+          "end": 3868541,
+          "from": "\"Discard\"",
+          "to": "\"放弃\""
+        },
+        {
+          "start": 3870822,
+          "end": 3870838,
+          "from": "\"Start tutorial\"",
+          "to": "\"开始教程\""
+        },
+        {
+          "start": 3871371,
+          "end": 3871381,
+          "from": "\"Continue\"",
+          "to": "\"继续\""
+        },
+        {
+          "start": 3871538,
+          "end": 3871553,
+          "from": "\"Push rejected\"",
+          "to": "\"推送被拒绝\""
+        },
+        {
+          "start": 3872140,
+          "end": 3872161,
+          "from": "\"Continue in browser\"",
+          "to": "\"在浏览器中继续\""
+        },
+        {
+          "start": 3872529,
+          "end": 3872556,
+          "from": "\"Re-authorization required\"",
+          "to": "\"需要重新授权\""
+        },
+        {
+          "start": 3873113,
+          "end": 3873134,
+          "from": "\"Continue in browser\"",
+          "to": "\"在浏览器中继续\""
+        },
+        {
+          "start": 3876265,
+          "end": 3876271,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 3876431,
+          "end": 3876443,
+          "from": "\"Create tag\"",
+          "to": "\"创建标签\""
+        },
+        {
+          "start": 3878281,
+          "end": 3878289,
+          "from": "\"Delete\"",
+          "to": "\"删除\""
+        },
+        {
+          "start": 3878807,
+          "end": 3878819,
+          "from": "\"repository\"",
+          "to": "\"仓库\""
+        },
+        {
+          "start": 3879041,
+          "end": 3879053,
+          "from": "\"repository\"",
+          "to": "\"仓库\""
+        },
+        {
+          "start": 3879664,
+          "end": 3879674,
+          "from": "\"Continue\"",
+          "to": "\"继续\""
+        },
+        {
+          "start": 3880075,
+          "end": 3880092,
+          "from": "\"Discard changes\"",
+          "to": "\"放弃更改\""
+        },
+        {
+          "start": 3880199,
+          "end": 3880224,
+          "from": "\"Confirm discard changes\"",
+          "to": "\"确认放弃更改\""
+        },
+        {
+          "start": 3881505,
+          "end": 3881512,
+          "from": "\"Error\"",
+          "to": "\"错误\""
+        },
+        {
+          "start": 3882592,
+          "end": 3882620,
+          "from": "\"Stash changes and continue\"",
+          "to": "\"贮藏更改并继续\""
+        },
+        {
+          "start": 3882762,
+          "end": 3882769,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3884980,
+          "end": 3884989,
+          "from": "\"Not Now\"",
+          "to": "\"暂不\""
+        },
+        {
+          "start": 3885617,
+          "end": 3885625,
+          "from": "\"Create\"",
+          "to": "\"创建\""
+        },
+        {
+          "start": 3895424,
+          "end": 3895471,
+          "from": "`Open in ${e.resolvedExternalEditor||\"editor\"}`",
+          "to": "`在 ${e.resolvedExternalEditor||\"editor\"} 中打开`"
+        },
+        {
+          "start": 3897080,
+          "end": 3897089,
+          "from": "\"Resolve\"",
+          "to": "\"解决\""
+        },
+        {
+          "start": 3897815,
+          "end": 3897821,
+          "from": "\"Undo\"",
+          "to": "\"撤销\""
+        },
+        {
+          "start": 3898395,
+          "end": 3898419,
+          "from": "\"All conflicts resolved\"",
+          "to": "\"所有冲突已解决\""
+        },
+        {
+          "start": 3899905,
+          "end": 3899910,
+          "from": "\"New\"",
+          "to": "\"新增\""
+        },
+        {
+          "start": 3901180,
+          "end": 3901214,
+          "from": "`Confirm abort ${e.toLowerCase()}`",
+          "to": "`确认中止 ${e.toLowerCase()}`"
+        },
+        {
+          "start": 3901798,
+          "end": 3901824,
+          "from": "`Abort ${e.toLowerCase()}`",
+          "to": "`中止 ${e.toLowerCase()}`"
+        },
+        {
+          "start": 3903707,
+          "end": 3903733,
+          "from": "`Begin ${e.toLowerCase()}`",
+          "to": "`开始 ${e.toLowerCase()}`"
+        },
+        {
+          "start": 3912362,
+          "end": 3912381,
+          "from": "\"Copy the full SHA\"",
+          "to": "\"复制完整 SHA\""
+        },
+        {
+          "start": 3922397,
+          "end": 3922411,
+          "from": "`Open in ${s}`",
+          "to": "`在 ${s} 中打开`"
+        },
+        {
+          "start": 3930628,
+          "end": 3930663,
+          "from": "\"Configure Copilot in app settings\"",
+          "to": "\"在应用设置中配置 Copilot\""
+        },
+        {
+          "start": 3930674,
+          "end": 3930709,
+          "from": "\"Configure Copilot in app settings\"",
+          "to": "\"在应用设置中配置 Copilot\""
+        },
+        {
+          "start": 3930927,
+          "end": 3930936,
+          "from": "\"Summary\"",
+          "to": "\"摘要\""
+        },
+        {
+          "start": 3930968,
+          "end": 3930977,
+          "from": "\"Changes\"",
+          "to": "\"更改\""
+        },
+        {
+          "start": 3931212,
+          "end": 3931227,
+          "from": "`Continue ${o}`",
+          "to": "`继续 ${o}`"
+        },
+        {
+          "start": 3931364,
+          "end": 3931376,
+          "from": "`Abort ${o}`",
+          "to": "`中止 ${o}`"
+        },
+        {
+          "start": 3934308,
+          "end": 3934323,
+          "from": "`Continue ${m}`",
+          "to": "`继续 ${m}`"
+        },
+        {
+          "start": 3934326,
+          "end": 3934338,
+          "from": "`Abort ${m}`",
+          "to": "`中止 ${m}`"
+        },
+        {
+          "start": 3940897,
+          "end": 3940912,
+          "from": "\"Merge options\"",
+          "to": "\"合并选项\""
+        },
+        {
+          "start": 3951127,
+          "end": 3951158,
+          "from": "\"Create branch and cherry-pick\"",
+          "to": "\"创建分支并拣选\""
+        },
+        {
+          "start": 3958796,
+          "end": 3958809,
+          "from": "\"Undo commit\"",
+          "to": "\"撤销提交\""
+        },
+        {
+          "start": 3959086,
+          "end": 3959096,
+          "from": "\"Continue\"",
+          "to": "\"继续\""
+        },
+        {
+          "start": 3961437,
+          "end": 3961447,
+          "from": "\"Continue\"",
+          "to": "\"继续\""
+        },
+        {
+          "start": 3961786,
+          "end": 3961813,
+          "from": "\"Invalidated account token\"",
+          "to": "\"账户令牌已失效\""
+        },
+        {
+          "start": 3962174,
+          "end": 3962179,
+          "from": "\"Yes\"",
+          "to": "\"是\""
+        },
+        {
+          "start": 3962197,
+          "end": 3962201,
+          "from": "\"No\"",
+          "to": "\"否\""
+        },
+        {
+          "start": 3962433,
+          "end": 3962443,
+          "from": "\"SSH Host\"",
+          "to": "\"SSH 主机\""
+        },
+        {
+          "start": 3962873,
+          "end": 3962878,
+          "from": "\"Yes\"",
+          "to": "\"是\""
+        },
+        {
+          "start": 3962896,
+          "end": 3962900,
+          "from": "\"No\"",
+          "to": "\"否\""
+        },
+        {
+          "start": 3963249,
+          "end": 3963269,
+          "from": "\"SSH Key Passphrase\"",
+          "to": "\"SSH 密钥密码短语\""
+        },
+        {
+          "start": 3963595,
+          "end": 3963616,
+          "from": "\"Remember passphrase\"",
+          "to": "\"记住密码短语\""
+        },
+        {
+          "start": 3967166,
+          "end": 3967175,
+          "from": "\"Dismiss\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3975427,
+          "end": 3975468,
+          "from": "\"Discarded changes will be unrecoverable\"",
+          "to": "\"放弃的更改将无法恢复\""
+        },
+        {
+          "start": 3976347,
+          "end": 3976376,
+          "from": "\"Permanently discard changes\"",
+          "to": "\"永久放弃更改\""
+        },
+        {
+          "start": 3976468,
+          "end": 3976476,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3980697,
+          "end": 3980706,
+          "from": "\"Dismiss\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 3980958,
+          "end": 3980975,
+          "from": "\"Open in browser\"",
+          "to": "\"在浏览器中打开\""
+        },
+        {
+          "start": 3981581,
+          "end": 3981600,
+          "from": "\"SSH User Password\"",
+          "to": "\"SSH 用户密码\""
+        },
+        {
+          "start": 3981919,
+          "end": 3981938,
+          "from": "\"Remember password\"",
+          "to": "\"记住密码\""
+        },
+        {
+          "start": 3983991,
+          "end": 3984012,
+          "from": "\"Open a pull request\"",
+          "to": "\"创建拉取请求\""
+        },
+        {
+          "start": 3986253,
+          "end": 3986267,
+          "from": "`Open in ${r}`",
+          "to": "`在 ${r} 中打开`"
+        },
+        {
+          "start": 3986679,
+          "end": 3986716,
+          "from": "\"View on GitHub\"+(d?\" Enterprise\":\"\")",
+          "to": "(\"在 GitHub 上查看\"+(d?\" Enterprise\":\"\"))"
+        },
+        {
+          "start": 3989556,
+          "end": 3989609,
+          "from": "\"Don’t worry, you can still create the pull request.\"",
+          "to": "\"别担心，你仍然可以创建拉取请求。\""
+        },
+        {
+          "start": 3992184,
+          "end": 3992207,
+          "from": "\"There are no changes.\"",
+          "to": "\"没有任何更改。\""
+        },
+        {
+          "start": 3993039,
+          "end": 3993047,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 3993888,
+          "end": 3993908,
+          "from": "\"Installing update…\"",
+          "to": "\"正在安装更新…\""
+        },
+        {
+          "start": 3996699,
+          "end": 3996723,
+          "from": "\"Notifications Settings\"",
+          "to": "\"通知设置\""
+        },
+        {
+          "start": 3996923,
+          "end": 3996947,
+          "from": "\"Notifications Settings\"",
+          "to": "\"通知设置\""
+        },
+        {
+          "start": 3999851,
+          "end": 3999896,
+          "from": "\"Select the type of notification to display:\"",
+          "to": "\"选择要显示的通知类型：\""
+        },
+        {
+          "start": 4004671,
+          "end": 4004678,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 4004791,
+          "end": 4004797,
+          "from": "\"Back\"",
+          "to": "\"返回\""
+        },
+        {
+          "start": 4006147,
+          "end": 4006156,
+          "from": "\"Dismiss\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 4006408,
+          "end": 4006425,
+          "from": "\"Open in browser\"",
+          "to": "\"在浏览器中打开\""
+        },
+        {
+          "start": 4007169,
+          "end": 4007184,
+          "from": "\"Commit anyway\"",
+          "to": "\"仍然提交\""
+        },
+        {
+          "start": 4009493,
+          "end": 4009508,
+          "from": "\"Commit anyway\"",
+          "to": "\"仍然提交\""
+        },
+        {
+          "start": 4009526,
+          "end": 4009534,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        },
+        {
+          "start": 4011700,
+          "end": 4011717,
+          "from": "\"Open repository\"",
+          "to": "\"打开仓库\""
+        },
+        {
+          "start": 4011749,
+          "end": 4011760,
+          "from": "\"Clone URL\"",
+          "to": "\"克隆 URL\""
+        },
+        {
+          "start": 4012079,
+          "end": 4012085,
+          "from": "\"Path\"",
+          "to": "\"路径\""
+        },
+        {
+          "start": 4015892,
+          "end": 4015911,
+          "from": "\"Rate limit preset\"",
+          "to": "\"速率限制预设\""
+        },
+        {
+          "start": 4015949,
+          "end": 4015955,
+          "from": "\"Done\"",
+          "to": "\"完成\""
+        },
+        {
+          "start": 4016715,
+          "end": 4016721,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 4016808,
+          "end": 4016818,
+          "from": "\"Endpoint\"",
+          "to": "\"端点\""
+        },
+        {
+          "start": 4017404,
+          "end": 4017425,
+          "from": "\"Token-based billing\"",
+          "to": "\"基于令牌的计费\""
+        },
+        {
+          "start": 4017542,
+          "end": 4017553,
+          "from": "\"Unlimited\"",
+          "to": "\"无限制\""
+        },
+        {
+          "start": 4017883,
+          "end": 4017898,
+          "from": "\"Used requests\"",
+          "to": "\"已用请求数\""
+        },
+        {
+          "start": 4018007,
+          "end": 4018029,
+          "from": "\"Remaining percentage\"",
+          "to": "\"剩余百分比\""
+        },
+        {
+          "start": 4018152,
+          "end": 4018161,
+          "from": "\"Overage\"",
+          "to": "\"超额使用\""
+        },
+        {
+          "start": 4022946,
+          "end": 4022955,
+          "from": "\"Account\"",
+          "to": "\"账户\""
+        },
+        {
+          "start": 4024719,
+          "end": 4024726,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 4027081,
+          "end": 4027100,
+          "from": "\"Copy the full SHA\"",
+          "to": "\"复制完整 SHA\""
+        },
+        {
+          "start": 4029800,
+          "end": 4029825,
+          "from": "`Bypass ${e.description}`",
+          "to": "`绕过 ${e.description}`"
+        },
+        {
+          "start": 4030107,
+          "end": 4030132,
+          "from": "`Bypass ${e.description}`",
+          "to": "`绕过 ${e.description}`"
+        },
+        {
+          "start": 4032590,
+          "end": 4032643,
+          "from": "\"Copilot is powered by AI, so mistakes are possible.\"",
+          "to": "\"Copilot 由 AI 驱动，因此可能出错。\""
+        },
+        {
+          "start": 4033574,
+          "end": 4033579,
+          "from": "\"Yes\"",
+          "to": "\"是\""
+        },
+        {
+          "start": 4033597,
+          "end": 4033601,
+          "from": "\"No\"",
+          "to": "\"否\""
+        },
+        {
+          "start": 4035778,
+          "end": 4035785,
+          "from": "\"Abort\"",
+          "to": "\"中止\""
+        },
+        {
+          "start": 4036224,
+          "end": 4036244,
+          "from": "\"Committing changes\"",
+          "to": "\"正在提交更改\""
+        },
+        {
+          "start": 4036464,
+          "end": 4036471,
+          "from": "\"Close\"",
+          "to": "\"关闭\""
+        },
+        {
+          "start": 4038241,
+          "end": 4038255,
+          "from": "\"Add worktree\"",
+          "to": "\"添加工作树\""
+        },
+        {
+          "start": 4038692,
+          "end": 4038705,
+          "from": "\"Branch name\"",
+          "to": "\"分支名称\""
+        },
+        {
+          "start": 4038988,
+          "end": 4039005,
+          "from": "\"Create worktree\"",
+          "to": "\"创建工作树\""
+        },
+        {
+          "start": 4039785,
+          "end": 4039791,
+          "from": "\"Name\"",
+          "to": "\"名称\""
+        },
+        {
+          "start": 4039915,
+          "end": 4039928,
+          "from": "`Rename ${e}`",
+          "to": "`重命名 ${e}`"
+        },
+        {
+          "start": 4041092,
+          "end": 4041100,
+          "from": "\"Remove\"",
+          "to": "\"移除\""
+        },
+        {
+          "start": 4041101,
+          "end": 4041109,
+          "from": "\"Delete\"",
+          "to": "\"删除\""
+        },
+        {
+          "start": 4105879,
+          "end": 4105899,
+          "from": "\"Current repository\"",
+          "to": "\"当前仓库\""
+        },
+        {
+          "start": 4121395,
+          "end": 4121419,
+          "from": "\"No repository selected\"",
+          "to": "\"未选择仓库\""
+        }
+      ]
+    },
+    "main.js": {
+      "path": "resources/app/main.js",
+      "originalSha256": "ed7b5643a4c802c666e4cadbed4751ef7d57b846b6da2df70d35cbd52c4aa15d",
+      "patchedSha256": "b43be0d1d8c5d0f5c4ea1a46be5e8bc76f4796471f3177e6416c757c7f03a9de",
+      "originalBytes": 237166,
+      "patchedBytes": 237423,
+      "replacementCount": 80,
+      "replacements": [
+        {
+          "start": 203428,
+          "end": 203438,
+          "from": "\"&Remove…\"",
+          "to": "\"移除(&R)…\""
+        },
+        {
+          "start": 203439,
+          "end": 203448,
+          "from": "\"&Remove\"",
+          "to": "\"移除(&R)\""
+        },
+        {
+          "start": 203528,
+          "end": 203535,
+          "from": "\"&File\"",
+          "to": "\"文件(&F)\""
+        },
+        {
+          "start": 203552,
+          "end": 203570,
+          "from": "\"New &repository…\"",
+          "to": "\"新建仓库(&R)…\""
+        },
+        {
+          "start": 203658,
+          "end": 203682,
+          "from": "\"Add &local repository…\"",
+          "to": "\"添加本地仓库(&L)…\""
+        },
+        {
+          "start": 203776,
+          "end": 203796,
+          "from": "\"Clo&ne repository…\"",
+          "to": "\"克隆仓库(&N)…\""
+        },
+        {
+          "start": 203926,
+          "end": 203937,
+          "from": "\"&Options…\"",
+          "to": "\"选项(&O)…\""
+        },
+        {
+          "start": 204033,
+          "end": 204040,
+          "from": "\"E&xit\"",
+          "to": "\"退出(&X)\""
+        },
+        {
+          "start": 204081,
+          "end": 204088,
+          "from": "\"&Edit\"",
+          "to": "\"编辑(&E)\""
+        },
+        {
+          "start": 204117,
+          "end": 204124,
+          "from": "\"&Undo\"",
+          "to": "\"撤销(&U)\""
+        },
+        {
+          "start": 204145,
+          "end": 204152,
+          "from": "\"&Redo\"",
+          "to": "\"重做(&R)\""
+        },
+        {
+          "start": 204175,
+          "end": 204181,
+          "from": "\"Cu&t\"",
+          "to": "\"剪切(&T)\""
+        },
+        {
+          "start": 204202,
+          "end": 204209,
+          "from": "\"&Copy\"",
+          "to": "\"复制(&C)\""
+        },
+        {
+          "start": 204231,
+          "end": 204239,
+          "from": "\"&Paste\"",
+          "to": "\"粘贴(&P)\""
+        },
+        {
+          "start": 204248,
+          "end": 204261,
+          "from": "\"Select &all\"",
+          "to": "\"全选(&A)\""
+        },
+        {
+          "start": 204332,
+          "end": 204339,
+          "from": "\"&Find\"",
+          "to": "\"查找(&F)\""
+        },
+        {
+          "start": 204406,
+          "end": 204413,
+          "from": "\"&View\"",
+          "to": "\"视图(&V)\""
+        },
+        {
+          "start": 204430,
+          "end": 204440,
+          "from": "\"&Changes\"",
+          "to": "\"更改(&C)\""
+        },
+        {
+          "start": 204518,
+          "end": 204528,
+          "from": "\"&History\"",
+          "to": "\"历史记录(&H)\""
+        },
+        {
+          "start": 204606,
+          "end": 204624,
+          "from": "\"Repository &list\"",
+          "to": "\"仓库列表(&L)\""
+        },
+        {
+          "start": 204715,
+          "end": 204731,
+          "from": "\"&Branches list\"",
+          "to": "\"分支列表(&B)\""
+        },
+        {
+          "start": 204816,
+          "end": 204833,
+          "from": "\"Wor&ktrees list\"",
+          "to": "\"工作树列表(&K)\""
+        },
+        {
+          "start": 204927,
+          "end": 204943,
+          "from": "\"Go to &Summary\"",
+          "to": "\"转到摘要(&S)\""
+        },
+        {
+          "start": 205158,
+          "end": 205201,
+          "from": "(c?\"Hide\":\"Show\")+\" Toggle Chan&ges Filter\"",
+          "to": "(\"\"+(c?\"Hide\":\"Show\")+\"更改过滤器\")"
+        },
+        {
+          "start": 205297,
+          "end": 205318,
+          "from": "\"Toggle &full screen\"",
+          "to": "\"切换全屏(&F)\""
+        },
+        {
+          "start": 205354,
+          "end": 205366,
+          "from": "\"Reset zoom\"",
+          "to": "\"重置缩放\""
+        },
+        {
+          "start": 205420,
+          "end": 205429,
+          "from": "\"Zoom in\"",
+          "to": "\"放大\""
+        },
+        {
+          "start": 205480,
+          "end": 205490,
+          "from": "\"Zoom out\"",
+          "to": "\"缩小\""
+        },
+        {
+          "start": 205542,
+          "end": 205567,
+          "from": "\"Expand active resizable\"",
+          "to": "\"展开当前可调整面板\""
+        },
+        {
+          "start": 205683,
+          "end": 205710,
+          "from": "\"Contract active resizable\"",
+          "to": "\"收起当前可调整面板\""
+        },
+        {
+          "start": 205829,
+          "end": 205838,
+          "from": "\"&Reload\"",
+          "to": "\"重新加载(&R)\""
+        },
+        {
+          "start": 205982,
+          "end": 206007,
+          "from": "\"&Toggle developer tools\"",
+          "to": "\"切换开发者工具(&T)\""
+        },
+        {
+          "start": 206148,
+          "end": 206162,
+          "from": "\"Force P&ush…\"",
+          "to": "\"强制推送(&U)…\""
+        },
+        {
+          "start": 206163,
+          "end": 206176,
+          "from": "\"Force P&ush\"",
+          "to": "\"强制推送(&U)\""
+        },
+        {
+          "start": 206177,
+          "end": 206184,
+          "from": "\"P&ush\"",
+          "to": "\"推送(&U)\""
+        },
+        {
+          "start": 206229,
+          "end": 206242,
+          "from": "\"&Repository\"",
+          "to": "\"仓库(&R)\""
+        },
+        {
+          "start": 206343,
+          "end": 206350,
+          "from": "\"Pu&ll\"",
+          "to": "\"拉取(&L)\""
+        },
+        {
+          "start": 206419,
+          "end": 206427,
+          "from": "\"&Fetch\"",
+          "to": "\"获取(&F)\""
+        },
+        {
+          "start": 206617,
+          "end": 206634,
+          "from": "\"&View on GitHub\"",
+          "to": "\"在 GitHub 上查看(&V)\""
+        },
+        {
+          "start": 206713,
+          "end": 206737,
+          "from": "`O&pen in ${t??\"shell\"}`",
+          "to": "`在 ${t??\"shell\"} 中打开(&P)`"
+        },
+        {
+          "start": 206812,
+          "end": 206831,
+          "from": "\"Show in E&xplorer\"",
+          "to": "\"在资源管理器中显示(&X)\""
+        },
+        {
+          "start": 206935,
+          "end": 206969,
+          "from": "`&Open in ${e??\"external editor\"}`",
+          "to": "`在 ${e??\"external editor\"} 中打开(&O)`"
+        },
+        {
+          "start": 207069,
+          "end": 207094,
+          "from": "\"Open in GitHub &Copilot\"",
+          "to": "\"在 GitHub Copilot 中打开(&C)\""
+        },
+        {
+          "start": 207192,
+          "end": 207205,
+          "from": "\"Open &with…\"",
+          "to": "\"打开方式(&W)…\""
+        },
+        {
+          "start": 207364,
+          "end": 207389,
+          "from": "\"Create &issue on GitHub\"",
+          "to": "\"在 GitHub 上创建议题(&I)\""
+        },
+        {
+          "start": 207497,
+          "end": 207513,
+          "from": "\"New work&tree…\"",
+          "to": "\"新建工作树(&T)…\""
+        },
+        {
+          "start": 207585,
+          "end": 207608,
+          "from": "\"Repository &settings…\"",
+          "to": "\"仓库设置(&S)…\""
+        },
+        {
+          "start": 207696,
+          "end": 207710,
+          "from": "\"New &branch…\"",
+          "to": "\"新建分支(&B)…\""
+        },
+        {
+          "start": 207796,
+          "end": 207806,
+          "from": "\"&Rename…\"",
+          "to": "\"重命名(&R)…\""
+        },
+        {
+          "start": 207892,
+          "end": 207902,
+          "from": "\"&Delete…\"",
+          "to": "\"删除(&D)…\""
+        },
+        {
+          "start": 207991,
+          "end": 208013,
+          "from": "\"Discard all changes…\"",
+          "to": "\"放弃所有更改…\""
+        },
+        {
+          "start": 208121,
+          "end": 208142,
+          "from": "\"&Stash all changes…\"",
+          "to": "\"贮藏所有更改(&S)…\""
+        },
+        {
+          "start": 208143,
+          "end": 208163,
+          "from": "\"&Stash all changes\"",
+          "to": "\"贮藏所有更改(&S)\""
+        },
+        {
+          "start": 208260,
+          "end": 208279,
+          "from": "`&Update from ${i}`",
+          "to": "`从 ${i} 更新(&U)`"
+        },
+        {
+          "start": 208429,
+          "end": 208449,
+          "from": "\"&Compare to branch\"",
+          "to": "\"与分支比较(&C)\""
+        },
+        {
+          "start": 208543,
+          "end": 208572,
+          "from": "\"&Merge into current branch…\"",
+          "to": "\"合并到当前分支(&M)…\""
+        },
+        {
+          "start": 208656,
+          "end": 208696,
+          "from": "\"Squas&h and merge into current branch…\"",
+          "to": "\"压缩合并到当前分支(&H)…\""
+        },
+        {
+          "start": 208802,
+          "end": 208827,
+          "from": "\"R&ebase current branch…\"",
+          "to": "\"将当前分支变基(&E)…\""
+        },
+        {
+          "start": 208916,
+          "end": 208936,
+          "from": "\"Compare on &GitHub\"",
+          "to": "\"在 GitHub 上比较(&G)\""
+        },
+        {
+          "start": 209030,
+          "end": 209053,
+          "from": "\"View branch on GitHub\"",
+          "to": "\"在 GitHub 上查看分支\""
+        },
+        {
+          "start": 209151,
+          "end": 209173,
+          "from": "\"Preview pull request\"",
+          "to": "\"预览拉取请求\""
+        },
+        {
+          "start": 209378,
+          "end": 209387,
+          "from": "\"&Branch\"",
+          "to": "\"分支(&B)\""
+        },
+        {
+          "start": 209428,
+          "end": 209443,
+          "from": "\"Report issue…\"",
+          "to": "\"报告问题…\""
+        },
+        {
+          "start": 209520,
+          "end": 209546,
+          "from": "\"&Contact GitHub support…\"",
+          "to": "\"联系 GitHub 支持(&C)…\""
+        },
+        {
+          "start": 209653,
+          "end": 209671,
+          "from": "\"Show User Guides\"",
+          "to": "\"查看用户指南\""
+        },
+        {
+          "start": 209730,
+          "end": 209755,
+          "from": "\"Show keyboard shortcuts\"",
+          "to": "\"查看键盘快捷键\""
+        },
+        {
+          "start": 209884,
+          "end": 209908,
+          "from": "\"S&how logs in Explorer\"",
+          "to": "\"在资源管理器中显示日志(&H)\""
+        },
+        {
+          "start": 210072,
+          "end": 210079,
+          "from": "\"&Help\"",
+          "to": "\"帮助(&H)\""
+        },
+        {
+          "start": 210104,
+          "end": 210127,
+          "from": "\"&About GitHub Desktop\"",
+          "to": "\"关于 GitHub Desktop(&A)\""
+        },
+        {
+          "start": 210203,
+          "end": 210226,
+          "from": "\"H&ide stashed changes\"",
+          "to": "\"隐藏贮藏的更改(&I)\""
+        },
+        {
+          "start": 210227,
+          "end": 210250,
+          "from": "\"Sho&w stashed changes\"",
+          "to": "\"显示贮藏的更改(&W)\""
+        },
+        {
+          "start": 222808,
+          "end": 222835,
+          "from": "\"Set spellcheck to English\"",
+          "to": "\"将拼写检查设置为英语\""
+        },
+        {
+          "start": 222839,
+          "end": 222874,
+          "from": "\"Set spellcheck to system language\"",
+          "to": "\"将拼写检查设置为系统语言\""
+        },
+        {
+          "start": 223504,
+          "end": 223525,
+          "from": "\"Unrecoverable error\"",
+          "to": "\"无法恢复的错误\""
+        },
+        {
+          "start": 232605,
+          "end": 232624,
+          "from": "\"Add to dictionary\"",
+          "to": "\"添加到词典\""
+        },
+        {
+          "start": 235174,
+          "end": 235204,
+          "from": "\"Reveal Repository in Finder?\"",
+          "to": "\"要在访达中显示仓库吗？\""
+        },
+        {
+          "start": 235213,
+          "end": 235255,
+          "from": "\"This repository might be an application.\"",
+          "to": "\"此仓库可能是一个应用程序。\""
+        },
+        {
+          "start": 235263,
+          "end": 235363,
+          "from": "\"Opening it directly could run software. You can reveal and select it in Finder without opening it.\"",
+          "to": "\"直接打开它可能会运行软件。你可以在访达中显示并选中它，而无需打开它。\""
+        },
+        {
+          "start": 235373,
+          "end": 235391,
+          "from": "\"Reveal in Finder\"",
+          "to": "\"在访达中显示\""
+        },
+        {
+          "start": 235392,
+          "end": 235400,
+          "from": "\"Cancel\"",
+          "to": "\"取消\""
+        }
+      ]
+    }
+  }
+}
