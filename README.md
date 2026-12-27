@@ -1,4 +1,13 @@
+---
+title: README
+slug: readme
+date: '2026-12-27'
+category: 随笔
+excerpt: ''
+---
+
 # GitHub Desktop 简体中文汉化工具
+*本项目由AI辅助完成*
 
 适用于 **Windows 版 GitHub Desktop 4.0.1** 的非官方汉化工具，支持一键安装中文界面、还原英文原版，以及管理英文备份。
 
@@ -10,12 +19,6 @@
 
 1. 完全退出 GitHub Desktop（包括系统托盘中的图标）。
 2. 从 GitHub Releases 下载 `github_desktop汉化工具.exe`，双击运行。
-   如果发布页还没有成品，可在仓库根目录执行下面的命令自行生成，输出为 `dist\github_desktop汉化工具.exe`：
-
-   ```powershell
-   powershell -NoProfile -ExecutionPolicy Bypass -File gui\build.ps1
-   ```
-
 3. 在工具中点击 **“1. 一键安装汉化”**，按提示点击“确定”。
 4. 重新启动 GitHub Desktop，即可看到中文界面。
 
@@ -27,7 +30,7 @@
 2. 双击打开 `github_desktop汉化工具.exe`，点击 **“2. 一键还原”**，按提示点击“确定”。
 3. 重新启动 GitHub Desktop，界面恢复为英文。
 
-还原只会把两个界面文件恢复成英文原版，**不会卸载 GitHub Desktop，也不会影响仓库、登录状态或设置**。如果用了脚本版安装，也可以双击 `patches\4.0.1\uninstall.cmd` 还原。还原完成后英文备份仍会保留。
+还原只会把两个界面文件恢复成英文原版，**不会卸载 GitHub Desktop，也不会影响仓库、登录状态或设置**。还原完成后英文备份仍会保留。
 
 ### 删除备份
 
